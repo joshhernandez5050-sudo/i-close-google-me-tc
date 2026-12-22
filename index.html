@@ -776,6 +776,7 @@
           Verify every paragraph below, then click <strong>Yes, Move Forward &amp; Create File →</strong>.
         </div>
 
+        <div id="review-changes" class="clause-box warn hidden" style="margin-bottom:10px;"></div>
         <div id="review-missing" class="clause-box danger hidden" style="margin-bottom:10px;" role="alert"></div>
 
         <div class="clause-box" style="margin-bottom:10px;">
@@ -974,6 +975,41 @@
             <div class="form-group">
               <label>Page 11 Other Side Agent Email</label>
               <input type="email" id="new-coop-email" placeholder="coop.agent@lubbockhomes.example.com" />
+            </div>
+          </div>
+        </div>
+
+        <div class="clause-box" style="margin-bottom:10px;">
+          <div class="clause-title"><span>Other Deadlines &amp; ¶ 11 Special Provisions</span></div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>¶ 6.D Title Objection Days</label>
+              <input type="number" min="0" id="new-objection-days" placeholder="Not entered" />
+            </div>
+            <div class="form-group">
+              <label>TREC 49-1 Appraisal Termination Days</label>
+              <input type="number" min="0" id="new-appraisal-days" placeholder="Not entered" />
+            </div>
+            <div class="form-group">
+              <label>TREC 49-1 If Appraised Below ($)</label>
+              <input type="number" min="0" id="new-appraisal-value" placeholder="Not entered" />
+            </div>
+            <div class="form-group">
+              <label>TREC 51-1 Tenant Leases Received?</label>
+              <select id="new-lease-copy">
+                <option value="">— Select —</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No (Seller Has 3 Days)</option>
+                <option value="N/A">N/A</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>TREC 51-1 Days to Terminate After Receipt</label>
+              <input type="number" min="0" id="new-lease-term-days" placeholder="Not entered" />
+            </div>
+            <div class="form-group full">
+              <label>¶ 11 Special Provisions</label>
+              <textarea id="new-special" rows="3" placeholder="None"></textarea>
             </div>
           </div>
         </div>
@@ -1707,6 +1743,7 @@
         if (d.executedDate && d.closingDate < d.executedDate) add("order", "pg1", "Closing is before the executed date", "Check both dates.");
         else if (optE && toIso(optE) > d.closingDate) add("optclose", "pg1", "Option period ends after closing", "Check the option days and closing date.");
       }
+      if ((d.contractChanges || []).length) add("changes", "pg8", "Crossed-out terms in the contract", `Crossed out on ${d.contractChanges.join("; ")}. The app used the new terms. Check each change and that every party initialed it.`);
       if (d.formWarning && d.executedDate >= "2026-07-01") add("oldform", "pg1", "Contract may be on an outdated TREC form", d.formWarning + ". Check with your broker.");
       if (!has(d.titleCompany) || /^(title company|not entered)$/i.test(d.titleCompany)) add("title", "pg2", "Title company missing", "Enter the ¶ 5 escrow agent.");
       if (!has(d.financing) || d.financing === "Not entered") add("fin", "pg2", "Type of financing missing", "Enter the loan type, or Cash.");
@@ -1727,6 +1764,8 @@
       if (!has(t.groundwater)) add("water", "pg4", "Water disclosure status missing", "Enter which ¶ 7.I box is checked (TREC 61-0).", /water/i);
       else if (t.groundwater === "No" && !has(t.waterDays)) add("waterdays", "pg4", "Water disclosure delivery days blank", "It hasn't been received and no deadline is on file.", /water/i);
       if (t.para4 === "Yes" && !/lease/i.test(add22)) add("lease", "pg4", "Lease addendum not listed", "¶ 4 is checked, but no lease addendum is on file.");
+      if (!cash && /appraisal|49-/i.test(add22) && !has(t.appraisalDays)) add("aprdays", "pg2", "Appraisal addendum days not entered", "If box (3) of TREC 49-1 is checked, enter its days so the deadline shows on the timeline. If the buyer waived this right, mark this fixed.");
+      if (/residential lease|51-/i.test(add22) && !has(t.leaseCopy)) add("leasecopy", "pg4", "Tenant lease delivery not entered", "Enter whether the buyer has received the leases (TREC 51-1).");
       if (!has(d.clientEmail) && !has(d.phone)) add("contact", "pg8", "Client email and phone missing", "¶ 21 notices need a delivery channel.");
       if (!has(d.coopEmail)) add("coop", "pg8", "Other side's agent email missing", "Enter it from ¶ 21 or the broker page.");
       if (t.sigsOk !== "Yes") add("sigs", "pg8", "Signatures and initials not confirmed", "Check every page yourself, then set this to Yes in the contract details.", /signature/i);
@@ -1777,6 +1816,10 @@
         const dl = Number(t.waterDays) > 0;
         add(A, "water", seller ? "Water disclosure delivered to the buyer? (¶ 7.I)" : "Water disclosure received? (¶ 7.I)", dl ? contractDay(t.waterDays) : ex(3), { hard: dl, cal: dl });
       }
+      if (t.leaseCopy === "No") {
+        add(A, "leases", seller ? "Tenant leases delivered to the buyer? (TREC 51-1)" : "Tenant leases received? (TREC 51-1)", contractDay(3), { hard: true, cal: true });
+        if (Number(t.leaseTermDays) > 0) add(A, "leaseterm", `Buyer's last day to terminate over the leases (${t.leaseTermDays} days after receiving them)`, toIso(addDays(contractDay(3), Number(t.leaseTermDays))), { yn: false, cal: true });
+      }
       add(A, "s3", "Contract sent to the title office?", ex(1), { msg: "title" });
       if (!cash && !seller) add(A, "s4", "Contract sent to the lender?", ex(1), { msg: "lender" });
       add(A, "s5", "Send congrats under contract email", ex(1), { yn: false, msg: "congrats" });
@@ -1803,9 +1846,14 @@
         if (!seller) add(D, "s14", "Send your upcoming appraisal email", clamp(toIso(addDays(opt(0), 2))), { yn: false, msg: "appraisal" });
         if (Number(t.financingDays) > 0) add(D, "fin", "Buyer approval (financing) deadline", contractDay(t.financingDays), { hard: true, cal: true });
       }
+      if (!cash && Number(t.appraisalDays) > 0) add(D, "apr", `Low-appraisal termination right ends${Number(t.appraisalValue) > 0 ? " (below " + currency(t.appraisalValue) + ")" : ""} (TREC 49-1)`, contractDay(t.appraisalDays), { yn: false, hard: true, cal: true });
       const sv = Number(d.surveyDays) > 0;
       add(D, "s16", t.surveyStatus === "New Survey Needed" ? "New survey received?" : "Survey and T-47 received?", sv ? contractDay(d.surveyDays) : ex(10), { hard: sv, cal: true });
       add(D, "s17", "Title commitment received?", clamp(toIso(addDays(ex(1), 20))) > cl(-7) ? cl(-7) : ex(21), { cal: true });
+      if (!seller && Number(t.objectionDays) > 0) {
+        const last = out.filter(x => x.id === "s16" || x.id === "s17").map(x => x.due).sort().pop();
+        add(D, "titleobj", `Title objections sent? (${t.objectionDays} days after receiving the commitment and survey)`, clamp(toIso(addDays(last, Number(t.objectionDays)))), { cal: true });
+      }
       add(D, "s18", cash || seller ? "Any amendments sent to title?" : "Any amendments to title and lender?", opt(0));
 
       add(E, "s20", "File submission and CDA", cl(-10), { yn: false });
@@ -1818,6 +1866,10 @@
       if (!seller) add(G, "s25", "Final walk through scheduled?", cl(-1), { cal: true });
       if (!seller) add(G, "s26", "Final walk through completed?", close);
       add(G, "s24", "Closing day: time scheduled?", close, { hard: true, cal: true });
+      if (String(t.special || "").trim()) {
+        const n = (t.special.match(/within\s+(\d{1,3})\s+days\s+(?:of|after|following)\s+(?:the\s+)?closing/i) || [])[1];
+        add(G, "special", `Special provisions carried out? (¶ 11)`, n ? toIso(addDays(close, Number(n))) : close, { hard: !!n, cal: true });
+      }
       add(G, "s27", "Send post closing email", toIso(addDays(close, 1)), { yn: false, msg: "post" });
       return out;
     }
@@ -2087,7 +2139,14 @@
             ${docTab === "pg4" ? `
               <div class="clause-box">
                 <div class="clause-title"><span>OTHER ¶ 4, 6 &amp; 7 TERMS</span></div>
-                <p>Residential Lease (¶ 4): ${val(t.para4)}<br/>Survey: ${val(t.surveyStatus)}${t.surveyPayer && t.surveyPayer !== "N/A" ? ` (paid by ${escapeHtml(t.surveyPayer)})` : ""}<br/>HOA: ${val(t.hoa)}<br/>Seller's Disclosure Received: ${val(t.disclosureStatus)}${t.disclosureDays ? ` (due in ${escapeHtml(t.disclosureDays)} days)` : ""}<br/>Water Disclosure: ${val(t.groundwater)}<br/>Home Warranty: <strong>${escapeHtml(t.warranty || "None entered")}</strong></p>
+                <p>Residential Lease (¶ 4): ${val(t.para4)}${t.leaseCopy === "No" ? " (leases due from seller in 3 days)" : ""}<br/>Title Objection Days (¶ 6.D): <strong>${escapeHtml(t.objectionDays || "Not entered")}</strong><br/>Survey: ${val(t.surveyStatus)}${t.surveyPayer && t.surveyPayer !== "N/A" ? ` (paid by ${escapeHtml(t.surveyPayer)})` : ""}<br/>HOA: ${val(t.hoa)}<br/>Seller's Disclosure Received: ${val(t.disclosureStatus)}${t.disclosureDays ? ` (due in ${escapeHtml(t.disclosureDays)} days)` : ""}<br/>Water Disclosure: ${val(t.groundwater)}<br/>Home Warranty: <strong>${escapeHtml(t.warranty || "None entered")}</strong></p>
+              </div>
+            ` : ""}
+
+            ${docTab === "pg2" && String(t.special || "").trim() ? `
+              <div class="clause-box warn">
+                <div class="clause-title"><span>¶ 11 SPECIAL PROVISIONS</span></div>
+                <p>${escapeHtml(t.special)}</p>
               </div>
             ` : ""}
 
@@ -2512,7 +2571,7 @@
       const label = {
         s2: seller ? "Seller's disclosure delivered" : "Seller's disclosure received", s6: optionEnd(d) ? "Earnest money and option fee received" : "Earnest money received",
         inspection: "Home inspection", s9: "Inspection report reviewed", s11: seller ? "Repair request answered" : "Repair request settled", s13: "Option period ends", s15: "Appraisal ordered", fin: "Loan approval deadline",
-        s16: "Survey received", s17: "Title commitment received", s19: "Repairs completed", s22: isCash(d) || seller ? "Settlement statement reviewed" : "Closing Disclosure signed",
+        s16: "Survey received", apr: "Appraisal deadline", s17: "Title commitment received", s19: "Repairs completed", s22: isCash(d) || seller ? "Settlement statement reviewed" : "Closing Disclosure signed",
         s25: "Final walk through", s24: "Closing day"
       };
       const need = {
@@ -2729,6 +2788,13 @@
           } catch (e) { boxItems.forEach(it => { it.str = "q"; }); }
         }
 
+        // Someone typed an X over a box instead of using a checkmark
+        boxItems.filter(b => b.str === "q").forEach(b => {
+          const x = items.find(it => /^[xX\u2713\u2714]$/.test(it.str.trim()) && Math.abs(it.y - b.y) < 6 && it.x + it.w / 2 > b.x - 3 && it.x + it.w / 2 < b.x + 1.3 * b.h);
+          if (x) { b.str = "[X]"; x.str = " "; }
+        });
+        if (!opts.inspection) await dropCrossedOut(page, i, items, opts.struck);
+
         for (const a of pageAnnots) {
           if (a.subtype !== "Widget" || !a.rect) continue;
           const [x0, y0, x1, y1] = a.rect;
@@ -2752,6 +2818,14 @@
           if (opts.onPage) opts.onPage(i, pdf.numPages);
           await pullPagePhotos(page, i, items, opts.photos);
         }
+
+        items.slice().forEach(it => {
+          const m = /^(\s*_{2,}\s*)([^\s_].*)$/.exec(it.str);
+          if (!m || !it.w) return;
+          it.str = m[2];
+          const shift = it.w * m[1].length / (m[1].length + m[2].length);
+          it.x += shift; it.w -= shift;
+        });
 
         // Rebuild the page in reading order (top-to-bottom lines, left-to-right within a line).
         // This also fixes flattened/DocuSign PDFs whose typed values are stored at the end of the page.
@@ -2913,6 +2987,53 @@
         if (blob && sink) sink.push({ id, blob });
         items.push({ str: `[${video ? "Video still" : "Photo"} ${id}: ${cap.join(" ").replace(/[\[\]]/g, "")}]`, x: r[0], y: r[3] - (Math.abs(photos[Math.max(0, n - 1)][3] - r[3]) <= 12 ? r[3] - photos[Math.max(0, n - 1)][3] : 0), w: 0, h: 10, photo: true });
       }
+    }
+
+    // Lines drawn through text are changes made before signing: leave that text out and report it
+    async function dropCrossedOut(page, pageNo, items, sink) {
+      const OPS = pdfjsLib.OPS, U = pdfjsLib.Util;
+      let ops;
+      try { ops = await page.getOperatorList(); } catch (e) { return; }
+      let ctm = [1, 0, 0, 1, 0, 0];
+      const stack = [], strikes = [];
+      const add = (x0, y0, x1, y1) => {
+        const a = U.applyTransform([x0, y0], ctm), b = U.applyTransform([x1, y1], ctm);
+        const w = Math.abs(a[0] - b[0]), h = Math.abs(a[1] - b[1]);
+        if (w > 5 && w < 420 && h < 1.5 + w * 0.05) strikes.push(a[0] < b[0] ? [a, b] : [b, a]);
+      };
+      ops.fnArray.forEach((fn, i) => {
+        const a = ops.argsArray[i];
+        if (fn === OPS.save) stack.push(ctm);
+        else if (fn === OPS.restore) ctm = stack.pop() || ctm;
+        else if (fn === OPS.transform) ctm = U.transform(ctm, a);
+        else if (fn === OPS.paintFormXObjectBegin) { stack.push(ctm); if (a && a[0]) ctm = U.transform(ctm, a[0]); }
+        else if (fn === OPS.paintFormXObjectEnd) ctm = stack.pop() || ctm;
+        else if (fn === OPS.constructPath) {
+          const c = a[1];
+          let k = 0, px = 0, py = 0;
+          a[0].forEach(op => {
+            if (op === OPS.rectangle) { add(c[k], c[k + 1] + c[k + 3] / 2, c[k] + c[k + 2], c[k + 1] + c[k + 3] / 2); if (Math.abs(c[k + 3]) > 3) strikes.pop(); k += 4; }
+            else if (op === OPS.moveTo) { px = c[k]; py = c[k + 1]; k += 2; }
+            else if (op === OPS.lineTo) { add(px, py, c[k], c[k + 1]); px = c[k]; py = c[k + 1]; k += 2; }
+            else k += op === OPS.curveTo ? 6 : op === OPS.curveTo2 || op === OPS.curveTo3 ? 4 : 0;
+          });
+        }
+      });
+      strikes.forEach(([a, b]) => {
+        const hit = items.filter(it => {
+          if (!it.str.trim() || /^[_\s.]+$/.test(it.str)) return false;
+          const w = it.w || 6, x0 = it.x, x1 = it.x + w;
+          const over = Math.min(x1, b[0]) - Math.max(x0, a[0]);
+          if (over < w * 0.6) return false;
+          const y = a[1] + (b[1] - a[1]) * ((x0 + x1) / 2 - a[0]) / Math.max(1, b[0] - a[0]);
+          // Through the middle of the letters; the form's own blank lines run under them
+          return y > it.y + it.h * 0.17 && y < it.y + it.h * 0.72;
+        }).sort((p, q) => p.x - q.x);
+        if (!hit.some(it => it.str !== "[X]" && it.str !== "q" && !/^(?:buyers?|sellers?|date)$/i.test(it.str.trim()))) return;
+        const text = hit.map(it => it.str === "[X]" ? "checked box" : it.str === "q" ? "" : it.str.trim()).filter(Boolean).join(" ").trim();
+        hit.forEach(it => { it.str = " "; });
+        if (text && sink) sink.push({ page: pageNo, text });
+      });
     }
 
     // Item headings on the Texas report form (TREC REI 7-6)
@@ -3347,11 +3468,14 @@
 
     let _editingDealId = null;
     let _scanFormWarning = "";
+    let _scanChanges = [];
     const TERM_FIELDS = {
       "new-loan-amount": "loanAmount", "new-para4": "para4", "new-financing-days": "financingDays", "new-title-addr": "titleAddr",
       "new-inspection-dt": "inspectionAt", "new-title-payer": "titlePayer", "new-survey-status": "surveyStatus", "new-survey-payer": "surveyPayer",
       "new-hoa": "hoa", "new-disclosure-status": "disclosureStatus", "new-disclosure-days": "disclosureDays", "new-warranty": "warranty",
       "new-groundwater": "groundwater", "new-water-days": "waterDays", "new-sigs-ok": "sigsOk", "new-closing-costs": "closingCosts", "new-comm-12b": "comm12b",
+      "new-objection-days": "objectionDays", "new-appraisal-days": "appraisalDays", "new-appraisal-value": "appraisalValue",
+      "new-lease-copy": "leaseCopy", "new-lease-term-days": "leaseTermDays", "new-special": "special",
       "new-addenda": "addenda", "new-other-broker": "otherBroker"
     };
     const DEAL_FIELDS = {
@@ -3361,11 +3485,12 @@
     };
 
     function resetReviewForm() {
-      document.querySelectorAll("#scan-step-review input, #scan-step-review select").forEach(el => {
+      document.querySelectorAll("#scan-step-review input, #scan-step-review select, #scan-step-review textarea").forEach(el => {
         el.value = el.id === "new-sigs-ok" ? "Check Required" : "";
         el.style.borderColor = "";
       });
       document.getElementById("review-missing").classList.add("hidden");
+      document.getElementById("review-changes").classList.add("hidden");
     }
 
     function setReviewMode(editing) {
@@ -3411,6 +3536,7 @@
       _scannedFileMeta = null;
       _editingDealId = null;
       _scanFormWarning = "";
+      _scanChanges = [];
       resetReviewForm();
       setReviewMode(false);
       document.getElementById("scan-file-input").value = "";
@@ -3437,7 +3563,9 @@
       if (lowerName.endsWith(".pdf")) {
         statusEl.textContent = "Reading PDF: " + file.name + "...";
         try {
-          const text = await extractTextFromPdfFile(file);
+          const struck = [];
+          const text = await extractTextFromPdfFile(file, { struck });
+          _scanChanges = struck.map(x => `page ${x.page}: "${x.text}"`);
           const realChars = (text || "").replace(/---\s*Page\s*\d+\s*---/g, "").replace(/\s+/g, "").length;
           if (realChars >= 200) {
             // Keep the whole contract (addenda and page 11 broker info sit at the end)
@@ -3797,8 +3925,29 @@
       const ccM = flat.match(/an\s+amount\s+not\s+to\s+exceed\s+\$\s*([\d,]+(?:\.\d{2})?)\s+to\s+be\s+applied\s+to\s+Buyer's\s+Expenses/i);
       if (ccM) set("new-closing-costs", num(ccM[1]));
 
+      // Deadlines found in ¶ 6.D, ¶ 11 and the addenda
+      const objM = flat.match(/earlier\s+of\s+\(i\)\s+the\s+Closing\s+Date\s+or\s+\(ii\)\s*(\d{1,3})\s+days/i);
+      if (objM) set("new-objection-days", objM[1]);
+      if (hasChecks && checked("ADDITIONAL\\s+RIGHT\\s+TO\\s+TERMINATE")) {
+        const a49 = (flat.match(/ADDITIONAL\s+RIGHT\s+TO\s+TERMINATE[\s\S]{0,700}/i) || [""])[0];
+        const dm = a49.match(/within\s+(\d{1,3})?\s*days\s+(\d{1,3})?\s*after/i);
+        if (dm && (dm[1] || dm[2])) set("new-appraisal-days", dm[1] || dm[2]);
+        const vm = a49.match(/less\s+than\s+\$\s*([\d,]{4,}(?:\.\d{2})?)?[\s;]*(?:and\s+([\d,]{4,}(?:\.\d{2})?))?/i);
+        if (vm && (vm[1] || vm[2])) set("new-appraisal-value", num(vm[1] || vm[2]));
+      }
+      if (/\[X\]\s*\(b\)\s*Buyer\s+has\s+not\s+received\s+a\s+copy\s+of\s+all\s+Residential/i.test(flat)) {
+        set("new-lease-copy", "No");
+        const lt = flat.match(/within\s+(\d{1,3})?\s*days\s*(\d{1,3})?\s*after\s+the\s+date\s+the\s+Buyer\s+receives\s+the\s+Residential\s+Leases/i);
+        if (lt && (lt[1] || lt[2])) set("new-lease-term-days", lt[1] || lt[2]);
+      } else if (/\[X\]\s*\(a\)\s*Buyer\s+has\s+received\s+a\s+copy\s+of\s+all\s+Residential/i.test(flat)) set("new-lease-copy", "Yes");
+      const spM = flat.match(/drafted\s+by\s+a\s+party\s+to\s+this\s+contract\s+or\s+a\s+party's\s+attorney\.?\s*\)([\s\S]{0,1500}?)12\.\s*SETTLEMENT/i);
+      if (spM) set("new-special", spM[1].replace(/^[\s.]+/, "").replace(/\s+\.\s*$/, "").trim());
+
       document.getElementById("scan-step-upload").classList.add("hidden");
       document.getElementById("scan-step-review").classList.remove("hidden");
+      const ch = document.getElementById("review-changes");
+      ch.classList.toggle("hidden", !_scanChanges.length);
+      ch.textContent = _scanChanges.length ? `Changes found. Crossed out on ${_scanChanges.join("; ")}. The new terms were used below — please check them.` : "";
       checkRequired("Not found in the contract. Please enter:");
       showToast(`Scanned! Filled ${filled} field(s) — please review.`);
     }
@@ -3959,6 +4108,7 @@
       if (!cash && !adds.some(a => /third party/i.test(a))) adds.unshift("Third Party Financing (TREC 40-11)");
       if (t.hoa === "Yes" && !adds.some(a => /hoa|owners/i.test(a))) adds.push("HOA Addendum (TREC 36-11)");
       adds.forEach(a => list.push(["add-" + a.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 40), "Addendum: " + a]));
+      if (t.para4 === "Yes" || t.leaseCopy === "No") list.push(["leases", "Copies of tenant leases"]);
       if (t.hoa === "Yes") list.push(["resale", "HOA resale certificate / subdivision information"]);
       list.push(["survey", t.surveyStatus === "New Survey Needed" ? "New survey" : "Existing survey and T-47 / T-47.1"], ["commitment", "Title commitment"]);
       if (!seller) list.push(["inspection", "Inspection report"]);
@@ -4669,6 +4819,7 @@
         activeSubTab: "audit",
         terms,
         formWarning: _scanFormWarning,
+        contractChanges: _scanChanges.slice(),
         flags: [],
         tasks: [],
         docsV: 2,
