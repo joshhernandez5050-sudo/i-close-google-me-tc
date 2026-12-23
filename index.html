@@ -715,6 +715,8 @@
           <label>Zillow Review Link</label>
           <input type="text" id="cfg-zillow" placeholder="https://www.zillow.com/reviews/write/..." />
         </div>
+        <div class="form-group full"><label>How Clients Can Pay Earnest Money and Option Fee</label><input type="text" id="cfg-payform" placeholder="e.g. Personal check or cashier's check" /></div>
+        <div class="form-group full"><label>Send the Approaching Closing Email This Many Days Before Closing</label><input type="number" min="1" max="30" id="cfg-closingdays" /></div>
         <div class="form-group full">
           <label>Transaction Coordinator / Admin Fee per Deal ($)</label>
           <input type="number" id="cfg-tc-fee" step="25" min="0" />
@@ -1114,18 +1116,38 @@
       <div style="display:flex; flex-direction:column; gap:10px; font-size:12.5px; line-height:1.55;">
         <div class="clause-box">
           <div class="clause-title"><span>1. Upload, Scan &amp; Read Raw PDF Contracts</span><span class="pill pill-blue">Sidebar</span></div>
-          <p>Click <strong>+ New Contract</strong>, choose who you represent, and upload a raw <code>.pdf</code> or <code>.txt</code> contract. Text is extracted directly in your browser using <strong>PDF.js</strong>. Verify all extracted fields and click <strong>Yes, Move Forward &amp; Create File →</strong>.</p>
+          <p>Click <strong>+ New Contract</strong>, choose who you represent, and upload the contract PDF. Scanned contracts work too, but take a few minutes. Check every field against the contract, choose <strong>Cash or Financed</strong>, and click <strong>Yes, Move Forward &amp; Create File →</strong>.</p>
         </div>
         <div class="clause-box">
           <div class="clause-title"><span>2. Timeline &amp; Yes/No Daily Reminders</span><span class="pill pill-blue">Sub-Tab 2</span></div>
-          <p>Click <strong>Yes</strong> to mark a step Done with today's date, <strong>No</strong> to pin it to the top <strong>🚨 Needs attention</strong> card, or <strong>N/A</strong> if the deal doesn't need it. Steps fit the deal: cash files have no lender steps, and seller files have their own list. <strong>Write Message</strong> opens a finished email or text you can edit. For alerts when this app is closed, use <strong>Export key dates (.ics)</strong>: timed deadlines (such as the 5:00 PM option end) alert 1 day and 1 hour before; all-day dates alert at 9 AM the day before and the day of. The app flags any file whose calendar is missing or out of date.</p>
+          <p>Click <strong>Yes</strong> to mark a step Done with today's date, <strong>No</strong> to pin it to the top <strong>🚨 Needs attention</strong> card, or <strong>N/A</strong> if the deal doesn't need it. Steps fit the deal: cash files have no lender steps, and seller files have their own list. <strong>Write Message</strong> opens a finished email or text you can edit. For alerts when this app is closed, use <strong>Export key dates (.ics)</strong>: the option period alerts at 9 AM the day before and 3 PM on the last day; client emails alert when it's time to send them; other timed dates alert 1 day and 1 hour before; all-day dates alert at 9 AM the day before and the day of. The app flags any file whose calendar is missing or out of date.</p>
         </div>
         <div class="clause-box">
-          <div class="clause-title"><span>3. Home Inspection Report Reader</span><span class="pill pill-gold">Sub-Tab 3</span></div>
+          <div class="clause-title"><span>3. Client Emails &amp; Your Option Alerts</span><span class="pill pill-blue">Sub-Tab 2</span></div>
+          <p><strong>📨 Emails &amp; Alerts for This Deal</strong> lists what goes out and when. Press <strong>Preview</strong> to read any of them.<br>• <strong>Congratulations:</strong> goes out the number of hours you choose after you turn on sending. Weekend days count toward the earnest money and option fee deadline; only a last day on a weekend or legal holiday moves to the next business day.<br>• <strong>Inspection (buyers):</strong> goes out 24 hours before. Enter the inspection date and time in the timeline.<br>• <strong>Option period:</strong> you're alerted at 9 AM the day before and 3 PM on the last day. Buyers get an email at 10 AM on the last day.<br>• <strong>Appraisal (financed buyers):</strong> you send it when you know the date.<br>• <strong>Approaching closing:</strong> goes out 3 days before unless you change it in section 6. First enter the closing time and the final walk through date and time in the timeline, and check the title office address.</p>
+        </div>
+        <div class="clause-box">
+          <div class="clause-title"><span>4. Flyer Designs</span><span class="pill pill-blue">Sub-Tab 2</span></div>
+          <p>These emails use your flyer designs, filled in from the deal:<br>• <strong>Under contract:</strong> buyers on 1-4 resale and new home contracts, and sellers on 1-4 resale.<br>• <strong>Approaching closing:</strong> financed buyers on 1-4 resale and new home contracts, and sellers on 1-4 resale.<br>All other emails are plain text. To fix something in a design, correct it on the deal; editing the text box in the preview only changes the plain text version. To send a design, use automatic sending, <strong>⚡ Send Now</strong>, or <strong>🎨 Copy Design</strong> and paste it into a new Gmail message on a computer. The <strong>Email</strong> and <strong>Text</strong> buttons use the plain text version.</p>
+        </div>
+        <div class="clause-box">
+          <div class="clause-title"><span>5. Automatic Sending &amp; Send Now</span><span class="pill pill-blue">Sub-Tab 2</span></div>
+          <p>Press <strong>⚡ Set Up Automatic Sending</strong> and follow the steps once, on a computer. Then check <strong>Send automatically</strong> on each deal you want; it stays off until you do. Emails go out from your Gmail even when this app is closed, and you get a copy of each.<br>• <strong>Send Now</strong> appears in the preview after setup. It emails the client right away.<br>• If a detail is missing, the list shows what it needs and that email waits.<br>• If the list says your sender has the older code, press <strong>Update It</strong> and follow the <strong>Already set up?</strong> steps.<br>• The setup stays on this device and isn't part of the JSON backup, so use one device for sending.<br>• Without the setup, you send each email yourself.</p>
+        </div>
+        <div class="clause-box">
+          <div class="clause-title"><span>6. Email Settings</span><span class="pill pill-blue">⚙ Split &amp; TC</span></div>
+          <p>Set these once under <strong>⚙ Split &amp; TC</strong>: your signature, your Google and Zillow review links, how clients can pay the earnest money and option fee, and how many days before closing the approaching closing email goes out. The hours for the congratulations email are on the automatic sending setup screen.</p>
+        </div>
+        <div class="clause-box">
+          <div class="clause-title"><span>7. After Closing</span><span class="pill pill-blue">Sub-Tab 5</span></div>
+          <p>Change the status to <strong>Closed</strong> to start the post-closing emails: driver's license and review request after 1 day, homestead exemption after 1 week, air filter after 1 month and then every 3 months. Add your Google and Zillow review links under <strong>⚙ Split &amp; TC</strong> first.</p>
+        </div>
+        <div class="clause-box">
+          <div class="clause-title"><span>8. Home Inspection Report Reader</span><span class="pill pill-gold">Sub-Tab 3</span></div>
           <p>Upload a raw inspection <code>.pdf</code> / <code>.txt</code> or paste its text. On the standard Texas report it uses the items the inspector marked <strong>Deficient</strong>. Edit the wording, add costs, track what was agreed, then click <strong>Repair Request</strong>, or <strong>With Photos</strong> for a version to print or save as a PDF. Tap a photo to enlarge it or move it to another issue. Always compare the list with the report.</p>
         </div>
         <div class="clause-box">
-          <div class="clause-title"><span>4. Install App, Dark Mode, PIN Lock &amp; BG Photo</span><span class="pill pill-green">Header</span></div>
+          <div class="clause-title"><span>9. Install App, Dark Mode, PIN Lock &amp; BG Photo</span><span class="pill pill-green">Header</span></div>
           <p>Use <strong>🌙 Dark</strong> for Dark Mode, <strong>🔒 Lock</strong> for a local 4-digit PIN, and <strong>Menu ▾</strong> for Install App instructions, Templates, Left/Right-Hand layout, Background Photo, and JSON Backup/Restore.</p>
         </div>
       </div>
@@ -1200,6 +1222,7 @@
         <li>Press <strong>Deploy → New deployment</strong>. Pick the type <strong>Web app</strong>, set Execute as <strong>Me</strong> and Who has access <strong>Anyone</strong>, then press <strong>Deploy</strong>.</li>
         <li>Copy the <strong>Web app URL</strong> and paste it here:</li>
       </ol>
+      <div class="clause-box" style="font-size:12.5px;"><strong>Already set up?</strong> To update it: copy the code, open your project at <a href="https://script.google.com/home" target="_blank" rel="noopener">script.google.com</a>, replace everything in the box and press <strong>Save</strong>. Then press <strong>Deploy → Manage deployments</strong>, the pencil, choose <strong>New version</strong> under Version, and press <strong>Deploy</strong>. The URL stays the same. Come back and press <strong>Save &amp; Test</strong>.</div>
       <div class="form-grid">
         <div class="form-group full"><label>Web App URL</label><input type="text" id="auto-url" placeholder="https://script.google.com/macros/s/.../exec" /></div>
         <div class="form-group full"><label>Send the Congratulations Email This Many Hours After I Turn It On</label><input type="number" min="0" id="auto-hours" /></div>
@@ -1217,17 +1240,21 @@
   <div class="modal-backdrop" id="modal-compose">
     <div class="modal" style="max-width:640px;">
       <h3 id="cmp-title">✉ Review &amp; Send</h3>
-      <p class="muted" style="margin-bottom:10px;">Edit anything below. Email and Text open your own app with the message filled in; nothing is sent until you press Send there.</p>
+      <p class="muted" style="margin-bottom:10px;">Edit anything below. Email and Text open your own app with the message filled in; nothing is sent until you press Send there. <strong>⚡ Send Now</strong>, if you see it, sends right away from your Gmail.</p>
       <div class="form-grid">
         <div class="form-group"><label>Email To</label><input type="text" id="cmp-to" placeholder="name@example.com" /></div>
         <div class="form-group"><label>Text To</label><input type="text" id="cmp-phone" placeholder="(806) 555-0100" /></div>
         <div class="form-group full"><label>Subject (Email Only)</label><input type="text" id="cmp-subject" /></div>
-        <div class="form-group full"><label>Message</label><textarea id="cmp-body" rows="12"></textarea></div>
+        <div class="form-group full hidden" id="cmp-design-wrap"><label>Designed Email</label><iframe id="cmp-design" sandbox="" title="Designed email preview" style="width:100%; height:430px; border:1px solid var(--border); border-radius:8px; background:#fff;"></iframe>
+          <div class="muted" id="cmp-design-note" style="font-size:12px; margin-top:4px;"></div></div>
+        <div class="form-group full"><label id="cmp-body-label">Message</label><textarea id="cmp-body" rows="12"></textarea></div>
       </div>
       <div class="modal-actions" style="flex-wrap:wrap;">
         <button class="btn" onclick="closeModal('modal-compose')">Close</button>
         <button class="btn" id="cmp-done" onclick="composeMarkDone()">✓ Mark Done</button>
         <button class="btn" onclick="copyTextSafe(document.getElementById('cmp-body').value); showToast('Message copied!')">📋 Copy</button>
+        <button class="btn hidden" id="cmp-copy-design" onclick="copyDesign()">🎨 Copy Design</button>
+        <button class="btn btn-gold hidden" id="cmp-send" onclick="composeSendNow()">⚡ Send Now</button>
         <button class="btn btn-green" onclick="composeText()">💬 Text</button>
         <button class="btn btn-dark" onclick="composeEmail()">✉ Email</button>
       </div>
@@ -1908,11 +1935,11 @@
       
       if (Number(String(t.warranty || "").replace(/[^\d.]/g, "")) > 0) add(E, "s21", "Home warranty ordered?", cl(-7));
       add(E, "s19", "Repairs complete?", cl(-5));
-      add(E, "s23", "Send approaching closing email (3 days before)", cl(-3), { yn: false, msg: "closing", cal: true, time: "10:00" });
+      add(E, "s23", `Send approaching closing email (${closingLead()} days before)`, cl(-closingLead()), { yn: false, msg: "closing", cal: true, time: "10:00" });
       add(E, "s22", cash || seller ? "Settlement statement reviewed?" : "Closing disclosure signed?", cash || seller ? cl(-2) : cl(-4), { cal: true });
       if (!cash && /third party|40-/i.test(t.addenda || "")) add(E, "propapp", "Last day to terminate over lender property approval (TREC 40-11 ¶ 2.B)", toIso(addDays(close, -3)), { yn: false, hard: true, cal: true });
 
-      if (!seller) add(G, "s25", "Final walk through scheduled?", cl(-1), { cal: true });
+      add(G, "s25", seller ? "Buyer's final walk through scheduled?" : "Final walk through scheduled?", cl(-1), { cal: true });
       if (!seller) add(G, "s26", "Final walk through completed?", close);
       add(G, "s24", "Closing day: time scheduled?", close, { hard: true, cal: true });
       if (String(t.special || "").trim()) {
@@ -1948,12 +1975,12 @@
       });
       steps.forEach((st, i) => { st.num = i + 1; });
       d.steps = steps;
-      d.stepsV = 3;
+      d.stepsV = 4;
       return { moved, kept };
     }
 
     function ensureDealSteps(d) {
-      if (d.stepsV !== 3 || !Array.isArray(d.steps) || !d.steps.length) {
+      if (d.stepsV !== 4 || !Array.isArray(d.steps) || !d.steps.length) {
         syncSteps(d);
         if (d.id === "deal-3") d.steps.forEach(st => { st.status = "Done"; });
       }
@@ -4616,6 +4643,8 @@
       document.getElementById("cfg-signature").value = state.settings.signature || "";
       document.getElementById("cfg-google").value = state.settings.googleReview || "";
       document.getElementById("cfg-zillow").value = state.settings.zillowReview || "";
+      document.getElementById("cfg-payform").value = state.settings.payForm || "";
+      document.getElementById("cfg-closingdays").value = closingLead();
       openModal("modal-commission");
     }
 
@@ -4629,6 +4658,10 @@
       const asLink = id => { const v = document.getElementById(id).value.trim(); return !v || /^https?:\/\//i.test(v) ? v : "https://" + v; };
       state.settings.googleReview = asLink("cfg-google");
       state.settings.zillowReview = asLink("cfg-zillow");
+      state.settings.payForm = document.getElementById("cfg-payform").value.trim();
+      const leadWas = closingLead();
+      state.settings.closingDays = Number(document.getElementById("cfg-closingdays").value) || 3;
+      if (closingLead() !== leadWas) state.deals.forEach(d => { ensureDealSteps(d); syncSteps(d); });
       state.settings.signature = document.getElementById("cfg-signature").value.trim();
       state.settings.tcFee = Math.max(0, Number(document.getElementById("cfg-tc-fee").value) || 0);
       saveState();
@@ -4661,6 +4694,121 @@
     }
 
     // ---- Ready-to-send messages, filled in from the file ----
+    // ---- Designed emails (the client's flyers) ----
+    // Each flyer is one list of cards. The email design and the plain-text version both come from it.
+    const FLYER_FORMS = /^(One to Four Family Resale|New Home Construction)$/;
+    // Under contract: seller on a 1-4 resale. Written to match the buyer flyer; duties come from the contract.
+    function sellerContractFlyer(d) {
+      if (!/^One to Four Family Resale$/.test(d.contractType || "One to Four Family Resale")) return null;
+      const t = d.terms || {}, opt = optionEnd(d), cash = isCash(d);
+      const long = dt => dt.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+      const by = n => long(addDays(d.executedDate, Number(n)));
+      const title = d.titleCompany && d.titleCompany !== "Not entered" ? d.titleCompany : "the title company";
+      const due = [];
+      if (t.surveyStatus === "Existing Survey" && Number(d.surveyDays) > 0) due.push(["Survey & T-47 due by", by(d.surveyDays)]);
+      if (t.disclosureStatus === "No" && Number(t.disclosureDays) > 0) due.push(["Seller\u2019s Disclosure due by", by(t.disclosureDays)]);
+      if (t.groundwater === "No" && Number(t.waterDays) > 0) due.push(["Water Disclosure due by", by(t.waterDays)]);
+      return {
+        heading: "Congratulations!", sub: "You\u2019re under contract, here\u2019s what comes next",
+        cards: [
+          { h: "Important dates", c: "#FFEBC2", rows: [["Executed Date", long(parseLocalDate(d.executedDate))], [opt ? "Buyer\u2019s Earnest & Option Fee due by" : "Buyer\u2019s Earnest Money due by", long(earnestDue(d.executedDate))]]
+            .concat(opt ? [["Buyer\u2019s Option Expiration", long(opt) + " at 5:00 PM"]] : [])
+            .concat([["Buyer\u2019s Inspections", t.inspectionAt ? long(parseLocalDate(t.inspectionAt.slice(0, 10))) + " at " + formatTime(t.inspectionAt.slice(11, 16)) : "To be scheduled"], ["Estimated closing", long(parseLocalDate(d.closingDate))]]) },
+          { h: "Paperwork", c: "#B5DFCE", rows: due, list: [`If you have a mortgage, call ${title} with your lender\u2019s name and loan number so they can order your payoff.`]
+            .concat(t.hoa === "Yes" ? ["Send me your HOA\u2019s name and contact information."] : [])
+            .concat(["Tell me about anything leased or financed on the house, like solar panels, a propane tank, water softener or security system.", "Watch your email and sign documents quickly."]) },
+          { h: "Inspections", c: "#FBB19B", list: ["The buyer will hire a licensed inspector. It usually takes a few hours, so plan to be away.", "Keep all utilities on and the pilot lights lit.", "Clear the way to the attic, electrical panel, water heater and A/C. Unlock gates, sheds and the garage.", "Take your pets with you or secure them."] },
+          { h: "Repairs", c: "#BFE3E5", list: ["The buyer may ask for repairs or a lower price. We will go over it together.", "You can agree, say no or make a counter offer. Nothing is final until it is in writing and signed by everyone."]
+            .concat(opt ? ["The buyer can cancel for any reason until the option period ends, so let\u2019s answer quickly."] : [])
+            .concat(["Agreed repairs must be finished before closing by licensed or professional contractors. Save your receipts."]) },
+          { h: "To Do", c: "#FFEBC2", list: ["Continue making any mortgage payments on time.", `Keep your homeowner\u2019s insurance until the ${cash ? "sale" : "loan"} is funded.`, "Keep the house and yard in the same condition.", cash ? "Start packing, but don\u2019t lock in moving plans you can\u2019t change until closing is confirmed." : "Start packing, but don\u2019t lock in moving plans you can\u2019t change until the buyer\u2019s loan is approved."] },
+          { h: "Do NOT", c: "#B5DFCE", list: ["Do NOT turn off any utilities.", "Do NOT remove anything attached to the house. Check with me first.", "Do NOT sign a new lease or take out a loan against the house.", "Do NOT discuss price or repairs with the buyer directly. Call me.", "Do NOT miss deadlines or ignore your agent."] }
+        ],
+        foot: `Give your payoff and bank details only to ${title}, using a phone number you trust. Be careful with any email or text that asks you to change them.`
+      };
+    }
+    function underContractFlyer(d) {
+      if (isSellerSide(d)) return sellerContractFlyer(d);
+      if (!/BUYER/.test(d.repType || "") || !FLYER_FORMS.test(d.contractType || "One to Four Family Resale")) return null;
+      const t = d.terms || {}, opt = optionEnd(d), cash = isCash(d);
+      const long = dt => dt.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+      const title = d.titleCompany && d.titleCompany !== "Not entered" ? d.titleCompany : "[fill in title company]";
+      const money = (v, name) => Number(v) > 0 ? currency(v) : `[fill in ${name}]`;
+      const both = Number(d.earnestMoney) > 0 && Number(d.optionFee) > 0 ? ` (${currency(Number(d.earnestMoney) + Number(d.optionFee))} total)` : "";
+      const insp = t.inspectionAt ? long(parseLocalDate(t.inspectionAt.slice(0, 10))) + " at " + formatTime(t.inspectionAt.slice(11, 16)) : "To be scheduled";
+      return {
+        heading: "Congratulations!", sub: "You\u2019re under contract, here\u2019s what comes next",
+        cards: [
+          { h: "Important dates", c: "#FFEBC2", rows: [["Executed Date", long(parseLocalDate(d.executedDate))], [opt ? "Earnest & Option Fee to be delivered by" : "Earnest Money to be delivered by", long(earnestDue(d.executedDate)) + " by 5:00 PM"]]
+            .concat(opt ? [["Option Expiration", long(opt) + " at 5:00 PM"]] : []).concat([["Inspections", insp], ["Estimated closing", long(parseLocalDate(d.closingDate))]]) },
+          { h: opt ? "Earnest Money and Option Fee" : "Earnest Money", c: "#B5DFCE", rows: [["In the amount of", money(d.earnestMoney, "earnest money") + " earnest money" + (opt ? " and " + money(d.optionFee, "option fee") + " option fee" + both : "")],
+            ["Written out to", title], ["In the form of", state.settings.payForm || "Ask the title company what they accept"], ["Delivered to", t.titleAddr || "[fill in title office address]"]],
+            note: opt ? "If the option fee is not delivered on time, you will not have an option period." : "" },
+          { h: "Inspections", c: "#FBB19B", list: ["A licensed home inspector will thoroughly inspect the house inside and out.", "We will both receive a copy of the report via email. It will include photos and details.", "Not everything on the report is an actual issue, most of them are FYI only.", "After examining the report, we will talk about repairs & your concerns."] },
+          { h: "Repairs", c: "#BFE3E5", list: ["We will only ask for what is necessary or most important. No cosmetic items.", "You can also re-negotiate price instead of asking for repairs."].concat(opt ? ["If the report reveals issues beyond your comfort level or the seller will not agree to any repairs, you may terminate the contract with no penalty, as long as you are within your option period."] : []) },
+          { h: "To Do", c: "#FFEBC2", list: ["Continue making all of your payments on time. Including your rent/mortgage payment.", "Save! Save! Save! You will have utility deposits & miscellaneous expenses after closing."].concat(cash ? [] : ["Review your loan estimate provided by your lender. Quickly respond or provide any additional loan related items."]).concat(["Start shopping for homeowner\u2019s insurance."]) },
+          { h: "Do NOT", c: "#B5DFCE", list: ["Do NOT skip any payments or make late payments.", "Do NOT apply for new loans/credit cards or make big purchases (car/furniture)", "Travel without knowing you can access your email.", "Make big withdrawals or move money between accounts", "Do NOT quit your job or change jobs.", "Do NOT deposit large amounts of cash", "Do NOT miss deadlines or ignore your agent."] }
+        ],
+        foot: `Before you send any money, call ${title} at a phone number you trust. Never rely on payment instructions that come only by email or text.`
+      };
+    }
+    // Approaching closing: buyer with a loan, and seller on a 1-4 resale
+    function closingFlyer(d) {
+      const seller = isSellerSide(d);
+      if (seller ? !/^One to Four Family Resale$/.test(d.contractType || "One to Four Family Resale") : !/BUYER/.test(d.repType || "") || isCash(d) || !FLYER_FORMS.test(d.contractType || "One to Four Family Resale")) return null;
+      const t = d.terms || {}, step = id => (d.steps || []).find(x => x.id === id);
+      const long = iso => parseLocalDate(iso).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+      const title = d.titleCompany && d.titleCompany !== "Not entered" ? d.titleCompany : "[fill in title company]";
+      const w = step("s25"), c = step("s24");
+      const rows = [["Final Walkthrough", w && w.due && w.status !== "N/A" && stepTime(w) ? long(w.due) + " at " + formatTime(w.time) : "To be scheduled"],
+            ["Closing date & Time", long(d.closingDate) + " at " + (c && stepTime(c) ? formatTime(c.time) : "[fill in closing time]")], ["Closing location", title + ", " + (t.titleAddr || "[fill in title office address]")]];
+      if (seller) {
+        const loan = isCash(d) ? "sale" : "loan";
+        return {
+          heading: "Approaching Closing", sub: "All parties must bring a valid photo ID",
+          cards: [
+            { h: "Important dates", c: "#FFEBC2", rows, p: ["Please make sure you have provided your mortgage payoff statement to the title company."] },
+            { h: "Before closing", c: "#B5DFCE", list: ["You must be present, inform your employer you are selling a house and schedule the day off.", `Do NOT turn off utilities. The buyer can not transfer utilities until all docs are signed AND the ${loan} is funded.`, "If you plan on taking doorbell camera and/or security system, and the contract lets you keep them, you must make repairs/replace before closing.", "Unless written into the contract, TV mounts, curtain rods & gas logs will stay with the home."] },
+            { h: "Before closing", c: "#A9D8DF", list: ["If you have pets, you need to clean the waste in the yard and fill in any holes.", "Mow the grass. Front, back and in the alley.", "Walk the inside and outside of the house. If you don\u2019t want to take it, throw it, please don\u2019t leave it.", "**All repair requests must be completed, unless otherwise agreed to."] },
+            { h: "Final Walk Through", c: "#FBB19B", list: ["Before closing, the buyer will do a final walk through. They will be making sure repairs have been completed, there is no new damage from moving and any items negotiated to be left behind are still with the house.", "If you create any new damage while moving out, you will be asked to repair it.", "Remotes that control anything else in the house need to stay."] },
+            { h: "Closing Day", c: "#B5DFCE", list: [`Gather all keys & garage door openers. Bring them with you to closing. Buyer can pick up when ${loan} is funded.`, "Update your address on your pet\u2019s ID tags and with their vet.", "Don\u2019t extinguish the water heater pilot and don\u2019t turn the A/C or heater up or down or off.", "Cancel your current internet provider service. Don\u2019t lose that router!", "Lawn service? Water delivery? Cancel any monthly autoshipments or update."] },
+            { h: "After closing", c: "#BFE3E5", list: ["Store your documents in a safe place.", "If you haven\u2019t already, update your address with USPS, along with sites like Amazon so your packages will arrive at your new house.", "Update your address on your pet\u2019s ID tags and with their vet.", "Cancel your homeowner\u2019s insurance. They will need a copy of your Closing Disclosure.", "**Pay your final utility bill once buyer has transferred service."] }
+          ],
+          foot: `Give your payoff and bank details only to ${title}, using a phone number you trust. Be careful with any email or text that asks you to change them.`
+        };
+      }
+      return {
+        heading: "Approaching Closing", sub: "All parties must bring a valid photo ID",
+        cards: [
+          { h: "Important dates", c: "#FFEBC2", rows,
+            p: ["Refer to your lender for the final amount you will need to bring.", "Cashier\u2019s check or wire transfer"] },
+          { h: "Before closing", c: "#B5DFCE", list: ["You must be present, inform your employer you are purchasing a house and schedule the day off.", "Your lender will run your credit again a few days before closing to make sure no new debt was incurred.", "You need to have the money for closing costs in your account, a new statement may be requested.", "You will need to schedule utility set up. Depending on the area, you may have multiple service providers. Do your research."] },
+          { h: "Autographs, please", c: "#FFEBC2", list: ["You will receive a document from your lender called a closing disclosure. This must be signed by midnight 3 days before closing or closing will be delayed. No exceptions.", "Compare the Closing Disclosure to your Loan Estimate for cost increases or decreases."] },
+          { h: "Final Walk Through", c: "#FBB19B", list: ["Before closing, we will walk through the house one more time to ensure requested repairs have been completed properly.", "We will make sure no new damage occurred from move out.", "This is not the time to ask for additional repairs because you didn\u2019t see the issues previously."] },
+          { h: "Closing Day", c: "#B5DFCE", list: ["Utility transfers, if you have not set this up online, you will need to appear in person and pay your deposit. Bring a copy of your closing documents and your ID.", "Update your address on your pet\u2019s ID tags and with their vet."] },
+          { h: "After closing", c: "#BFE3E5", list: ["Store your documents in a safe place. You may need them if you decide to sell in the future.", "Change the HVAC filter and make a note in your calendar to do this monthly.", "Replace the batteries in the smoke detectors and thermostat", "Change your address for all your online delivery services. Amazon, DoorDash, grocery delivery", "Change your address on your driver\u2019s license."] }
+        ],
+        foot: `Before you wire any money, call ${title} at a phone number you trust. Never rely on wiring instructions, or changes to them, that come by email or text.`
+      };
+    }
+    function closingLead() { return Math.min(30, Math.max(1, Math.round(numOr(state.settings.closingDays, 3)) || 3)); }
+    function flyerText(f, d) {
+      return `Hi ${d.clients},\n\n${/!$/.test(f.heading) ? f.heading + " " + f.sub + ":" : f.heading.toUpperCase() + "\n" + f.sub + "\nProperty:"} ${d.address}\n\n` + f.cards.map(c => c.h.toUpperCase() + "\n" + (c.rows || []).map(r => `${r[0]}: ${r[1]}`).concat(c.p || [], (c.list || []).map(x => "\u2022 " + x.replace(/^\*\*/, "")), c.note ? ["IMPORTANT: " + c.note] : []).join("\n")).join("\n\n")
+        + `\n\n${f.foot}` + (state.settings.signature ? "\n\n" + state.settings.signature : "");
+    }
+    // Tables and inline styles, because that's what email apps support. Cards sit side by side on a computer and stack on a phone.
+    function flyerHtml(f, d) {
+      const e = escapeHtml, serif = "'Playfair Display',Georgia,serif", sans = "Poppins,'Trebuchet MS',Arial,sans-serif";
+      const card = c => `<div style="display:inline-block;width:100%;max-width:310px;vertical-align:top;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:separate;"><tr><td style="padding:7px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #222222;border-radius:9px;border-collapse:separate;"><tr><td align="center" style="padding:5px 0 4px;"><table role="presentation" cellpadding="0" cellspacing="0" style="border-collapse:collapse;"><tr><td width="18" style="padding:0;font-size:0;line-height:0;"><div style="width:0;height:0;font-size:0;line-height:0;border-style:solid;border-width:27px 0 27px 18px;border-color:${c.c} ${c.c} ${c.c} #ffffff;"></div></td><td align="center" style="padding:0;background:${c.c};width:172px;height:54px;font-family:${serif};font-size:19px;line-height:22px;color:#000000;">${e(c.h)}</td><td width="18" style="padding:0;font-size:0;line-height:0;"><div style="width:0;height:0;font-size:0;line-height:0;border-style:solid;border-width:27px 18px 27px 0;border-color:${c.c} #ffffff ${c.c} ${c.c};"></div></td></tr></table></td></tr><tr><td style="padding:4px 13px 12px;font-family:${sans};font-size:14px;line-height:20px;color:#111111;">`
+        + (c.rows || []).map(r => `<div style="padding:5px 0;border-bottom:1px solid #222222;">${e(r[0])}: <b>${e(r[1])}</b></div>`).join("")
+        + (c.p || []).map(x => `<div style="padding-top:8px;">${e(x)}</div>`).join("")
+        + (c.list ? `<ul style="margin:${c.rows && c.rows.length ? "9px" : "0"} 0 0;padding:0 0 0 18px;">${c.list.map(x => `<li style="margin:0 0 7px;">${x.startsWith("**") ? `<b>${e(x.slice(2))}</b>` : e(x)}</li>`).join("")}</ul>` : "")
+        + (c.note ? `<div style="padding-top:9px;font-weight:bold;color:#B42318;">${e(c.note)}</div>` : "") + `</td></tr></table></td></tr></table></div>`;
+      return `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head><body style="margin:0;padding:0;background:#CDD2B0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#CDD2B0;"><tr><td align="center" style="padding:20px 6px;"><div style="max-width:640px;margin:0 auto;"><div style="font-family:Calistoga,'Cooper Black',Georgia,serif;font-size:46px;line-height:50px;font-weight:bold;color:#000000;">${e(f.heading)}</div><div style="font-family:${serif};font-size:23px;line-height:30px;color:#000000;padding:4px 8px 6px;">${e(f.sub)}</div><div style="font-family:${sans};font-size:14px;line-height:20px;color:#111111;padding:2px 8px 10px;">${e(d.clients)} &bull; ${e(d.address)}</div><div style="font-size:0;text-align:center;">`
+        + f.cards.map(card).join("").replace(/<div style="display:inline-block/g, '<div align="left" style="text-align:left;display:inline-block')
+        + `</div><div style="font-family:${sans};font-size:13px;line-height:19px;color:#111111;padding:10px 12px;text-align:left;">${e(f.foot)}${state.settings.signature ? `<br><br><b>${e(state.settings.signature)}</b>` : ""}</div></div></td></tr></table></body></html>`;
+    }
+
     function messageFor(d, kind) {
       const addr = d.address, street = addr.split(",")[0];
       const close = formatDate(parseLocalDate(d.closingDate));
@@ -4701,6 +4849,8 @@
         anniversary: { ...client, subject: `Happy home anniversary!`, body: hi + `Happy anniversary at ${street}! I hope you're enjoying the home.\n\nIf you'd like to know what it's worth today, or you know someone thinking about moving, I'm always happy to help.` + sign },
         repairs: { to: d.coopEmail || "", phone: "", subject: `Repair request: ${street}`, body: repairRequestText(d) + sign }
       };
+      const flyer = kind === "congrats" ? underContractFlyer(d) : kind === "closing" ? closingFlyer(d) : null;
+      if (flyer) Object.assign(M[kind], { body: flyerText(flyer, d), html: flyerHtml(flyer, d) });
       return M[kind];
     }
     function formatTime(t) {
@@ -4708,7 +4858,7 @@
       return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`;
     }
 
-    const AUTO_SCRIPT = "// I Close, Google Me TC - email sender. Runs in your own Google account.\n// 1) Run \"setup\" once.  2) Deploy as a web app.  Keep this code private: the line below is its password.\nvar SECRET = \"__SECRET__\";\n\nfunction setup() {\n  ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });\n  ScriptApp.newTrigger(\"sendDue\").timeBased().everyMinutes(5).create();\n}\n\nfunction me() { return Session.getEffectiveUser().getEmail(); }\n\nfunction reply(o) {\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock();\n  try {\n    var q = JSON.parse(e.postData.contents);\n    if (SECRET.length < 40 || q.secret !== SECRET) return reply({ ok: false, error: \"Wrong code\" });\n    lock.waitLock(20000);\n    var store = PropertiesService.getScriptProperties();\n    if (q.action === \"test\") {\n      MailApp.sendEmail(me(), \"Google Me TC: automatic sending works\", \"Your app is connected. Client emails will come from this address, and you'll get a copy of each one.\");\n      return reply({ ok: true, me: me(), running: ScriptApp.getProjectTriggers().length > 0 });\n    }\n    var all = store.getProperties();\n    if (q.action === \"clear\") {\n      Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\") === 0) store.deleteProperty(k); });\n      return reply({ ok: true });\n    }\n    if (q.action === \"sync\") {\n      var deal = String(q.deal);\n      Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\" + deal + \"|\") === 0) store.deleteProperty(k); });\n      var add = {};\n      (q.items || []).forEach(function (x) {\n        var tail = deal + \"|\" + x.id + \"|\" + x.when;\n        if (!all[\"s|\" + tail]) add[\"q|\" + tail] = JSON.stringify({ to: x.to, subject: x.subject, body: x.body, name: x.name || \"\", tries: 0 });\n      });\n      store.setProperties(add);\n      var sent = {}, missed = {};\n      Object.keys(all).forEach(function (k) {\n        var p = k.split(\"|\");\n        if (p[1] !== deal) return;\n        if (p[0] === \"s\") sent[p[2] + \"|\" + p[3]] = Number(all[k]);\n        if (p[0] === \"m\") missed[p[2]] = all[k];\n      });\n      return reply({ ok: true, sent: sent, missed: missed });\n    }\n    return reply({ ok: false, error: \"Unknown request\" });\n  } catch (err) {\n    return reply({ ok: false, error: String(err) });\n  } finally {\n    lock.releaseLock();\n  }\n}\n\nfunction sendDue() {\n  var lock = LockService.getScriptLock();\n  if (!lock.tryLock(20000)) return;\n  try {\n    var store = PropertiesService.getScriptProperties(), all = store.getProperties(), now = Date.now(), mine = me();\n    Object.keys(all).forEach(function (k) {\n      var p = k.split(\"|\"), when = Number(p[3] || 0);\n      // Forget old history after about 13 months\n      if ((p[0] === \"s\" || p[0] === \"m\") && now - when > 400 * 86400000) { store.deleteProperty(k); return; }\n      if (p[0] !== \"q\" || when > now) return;\n      var x = JSON.parse(all[k]), tail = p.slice(1).join(\"|\");\n      store.deleteProperty(k);\n      // Never send a client something hours late, such as \"today is the last day\"\n      if (now - when > 3 * 3600000) {\n        store.setProperty(\"m|\" + tail, \"too late\");\n        MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"This was due earlier but could not go out on time, so it was not sent. Please contact the client yourself.\\n\\nTo: \" + x.to + \"\\n\\n\" + x.body);\n        return;\n      }\n      // Marked as sent first, so a crash can never send the same email twice\n      store.setProperty(\"s|\" + tail, String(now));\n      try {\n        if (x.to === \"me\") MailApp.sendEmail(mine, x.subject, x.body);\n        else {\n          var o = { bcc: mine };\n          if (x.name) o.name = x.name;\n          MailApp.sendEmail(x.to, x.subject, x.body, o);\n        }\n      } catch (err) {\n        store.deleteProperty(\"s|\" + tail);\n        x.tries = (x.tries || 0) + 1;\n        if (x.tries < 3) store.setProperty(k, JSON.stringify(x));\n        else {\n          store.setProperty(\"m|\" + tail, \"email error\");\n          try { MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"Google could not send this. Check the address: \" + x.to + \"\\n\\n\" + String(err)); } catch (e2) {}\n        }\n      }\n    });\n  } finally {\n    lock.releaseLock();\n  }\n}\n";
+    const AUTO_SCRIPT = "// I Close, Google Me TC - email sender. Runs in your own Google account.\n// 1) Run \"setup\" once.  2) Deploy as a web app.  Keep this code private: the line below is its password.\nvar SECRET = \"__SECRET__\";\nvar VERSION = 2;\n\nfunction setup() {\n  ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });\n  ScriptApp.newTrigger(\"sendDue\").timeBased().everyMinutes(5).create();\n}\n\n// Designed emails are long, so they are stored compressed\nfunction pack(o) { return \"z\" + Utilities.base64Encode(Utilities.gzip(Utilities.newBlob(JSON.stringify(o), \"text/plain\")).getBytes()); }\nfunction unpack(t) {\n  if (t.charAt(0) !== \"z\") return JSON.parse(t);\n  return JSON.parse(Utilities.ungzip(Utilities.newBlob(Utilities.base64Decode(t.slice(1)), \"application/x-gzip\")).getDataAsString(\"UTF-8\"));\n}\n\nfunction deliver(x) {\n  if (x.to === \"me\") { MailApp.sendEmail(me(), x.subject, x.body); return; }\n  var o = { bcc: me() };\n  if (x.name) o.name = x.name;\n  if (x.html) o.htmlBody = x.html;\n  MailApp.sendEmail(x.to, x.subject, x.body, o);\n}\n\nfunction me() { return Session.getEffectiveUser().getEmail(); }\n\nfunction reply(o) {\n  o.v = VERSION;\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock();\n  try {\n    var q = JSON.parse(e.postData.contents);\n    if (SECRET.length < 40 || q.secret !== SECRET) return reply({ ok: false, error: \"Wrong code\" });\n    lock.waitLock(20000);\n    var store = PropertiesService.getScriptProperties();\n    if (q.action === \"test\") {\n      MailApp.sendEmail(me(), \"Google Me TC: automatic sending works\", \"Your app is connected. Client emails will come from this address, and you'll get a copy of each one.\");\n      return reply({ ok: true, me: me(), running: ScriptApp.getProjectTriggers().length > 0 });\n    }\n    var all = store.getProperties();\n    if (q.action === \"send\") {\n      deliver(q.item);\n      return reply({ ok: true });\n    }\n    if (q.action === \"clear\") {\n      Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\") === 0) store.deleteProperty(k); });\n      return reply({ ok: true });\n    }\n    if (q.action === \"sync\") {\n      var deal = String(q.deal);\n      Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\" + deal + \"|\") === 0) store.deleteProperty(k); });\n      var add = {};\n      (q.items || []).forEach(function (x) {\n        var tail = deal + \"|\" + x.id + \"|\" + x.when;\n        if (!all[\"s|\" + tail]) add[\"q|\" + tail] = pack({ to: x.to, subject: x.subject, body: x.body, html: x.html || \"\", name: x.name || \"\", tries: 0 });\n      });\n      store.setProperties(add);\n      var sent = {}, missed = {};\n      Object.keys(all).forEach(function (k) {\n        var p = k.split(\"|\");\n        if (p[1] !== deal) return;\n        if (p[0] === \"s\") sent[p[2] + \"|\" + p[3]] = Number(all[k]);\n        if (p[0] === \"m\") missed[p[2]] = all[k];\n      });\n      return reply({ ok: true, sent: sent, missed: missed });\n    }\n    return reply({ ok: false, error: \"Unknown request\" });\n  } catch (err) {\n    return reply({ ok: false, error: String(err) });\n  } finally {\n    lock.releaseLock();\n  }\n}\n\nfunction sendDue() {\n  var lock = LockService.getScriptLock();\n  if (!lock.tryLock(20000)) return;\n  try {\n    var store = PropertiesService.getScriptProperties(), all = store.getProperties(), now = Date.now(), mine = me();\n    Object.keys(all).forEach(function (k) {\n      var p = k.split(\"|\"), when = Number(p[3] || 0);\n      // Forget old history after about 13 months\n      if ((p[0] === \"s\" || p[0] === \"m\") && now - when > 400 * 86400000) { store.deleteProperty(k); return; }\n      if (p[0] !== \"q\" || when > now) return;\n      var x = unpack(all[k]), tail = p.slice(1).join(\"|\");\n      store.deleteProperty(k);\n      // Never send a client something hours late, such as \"today is the last day\"\n      if (now - when > 3 * 3600000) {\n        store.setProperty(\"m|\" + tail, \"too late\");\n        MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"This was due earlier but could not go out on time, so it was not sent. Please contact the client yourself.\\n\\nTo: \" + x.to + \"\\n\\n\" + x.body);\n        return;\n      }\n      // Marked as sent first, so a crash can never send the same email twice\n      store.setProperty(\"s|\" + tail, String(now));\n      try {\n        deliver(x);\n      } catch (err) {\n        store.deleteProperty(\"s|\" + tail);\n        x.tries = (x.tries || 0) + 1;\n        if (x.tries < 3) store.setProperty(k, pack(x));\n        else {\n          store.setProperty(\"m|\" + tail, \"email error\");\n          try { MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"Google could not send this. Check the address: \" + x.to + \"\\n\\n\" + String(err)); } catch (e2) {}\n        }\n      }\n    });\n  } finally {\n    lock.releaseLock();\n  }\n}\n";
     function hasBlanks(text) { return /\[(?:fill in|Add your)[^\]]*\]/i.test(text); }
 
     // ---- Email schedule and automatic sending ----
@@ -4734,7 +4884,7 @@
           add("option-3pm", "", "Alert to you: option period ends today at 5:00", at(iso, 15), { to: "me", done: done("s13") });
         }
         if (!seller && !isCash(d)) add("appraisal", "appraisal", "Upcoming appraisal", null, { done: done("s14"), stepId: "s14", manual: "You send this one when you know the date" });
-        if (d.closingDate) add("closing", "closing", "You're approaching closing (3 days before)", at(toIso(addDays(d.closingDate, -3)), 10), { done: done("s23"), stepId: "s23" });
+        if (d.closingDate) add("closing", "closing", `You're approaching closing (${closingLead()} days before)`, at(toIso(addDays(d.closingDate, -closingLead())), 10), { done: done("s23"), stepId: "s23" });
       }
       if (closed) followUps(d).forEach(f => {
         if (f.na || !f.due || f.id === "gift") return;
@@ -4750,7 +4900,7 @@
         x.sent = (d.mailSent || {})[x.id] && x.when && d.mailSent[x.id].when === x.when.getTime() ? d.mailSent[x.id].at : 0;
         if (x.to === "client") {
           const m = messageFor(d, x.kind);
-          Object.assign(x, { subject: m.subject, body: m.body, email: m.to });
+          Object.assign(x, { subject: m.subject, body: m.body, html: m.html || "", email: m.to });
           x.problem = !m.to ? "Add the client's email in Edit Details" : hasBlanks(m.body) ? "Needs: " + [...m.body.matchAll(/\[(?:fill in )?([^\]]+)\]/gi)].map(q => q[1]).join(", ") : "";
         } else {
           x.subject = `${x.id === "option-3pm" ? "3:00 PM ALERT: option period ends TODAY at 5:00 PM" : "Option period ends TOMORROW at 5:00 PM"} - ${d.address.split(",")[0]}`;
@@ -4766,6 +4916,7 @@
       const c = conn || state.settings;
       const r = await fetch(c.autoUrl, { method: "POST", body: JSON.stringify(Object.assign({ secret: c.autoSecret }, payload)) });
       const j = await r.json();
+      if (!conn && j.ok) state.settings.autoV = j.v || 1;
       if (!j.ok) throw new Error(j.error || "The sender refused the request");
       return j;
     }
@@ -4774,7 +4925,7 @@
       const now = Date.now();
       // Items stay listed for an hour past their time so a slow sender can finish them
       return emailPlan(d).filter(x => x.when && !x.done && !x.sent && !x.problem && x.when.getTime() > now - 3600000)
-        .map(x => ({ id: x.id, when: x.when.getTime(), to: x.email, subject: x.subject, body: x.body, name: (state.settings.signature || "").split(",")[0].trim() }));
+        .map(x => ({ id: x.id, when: x.when.getTime(), to: x.email, subject: x.subject, body: x.body, html: x.html || "", name: (state.settings.signature || "").split(",")[0].trim() }));
     }
     function textHash(t) { let h = 5381; for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; return h.toString(36); }
 
@@ -4870,6 +5021,7 @@
               : `<button class="btn btn-gold btn-sm" onclick="openAutoSetup()">⚡ Set Up Automatic Sending</button>`}
           </div>
           ${state.autoError && d.autoSend ? `<div class="clause-box danger" role="alert">${escapeHtml(state.autoError)} <button class="btn btn-sm" onclick="autoSync(true)">Try Again</button></div>` : ""}
+          ${ready && (state.settings.autoV || 1) < 2 ? `<div class="clause-box">Your sender in Google has the older code, so emails go out as plain text without the design. <button class="btn btn-sm" onclick="openAutoSetup()">Update It</button></div>` : ""}
           ${plan.map(row).join("") || `<div class="muted">Nothing planned.</div>`}
           ${ready ? `<div style="margin-top:8px;"><button class="btn btn-sm" onclick="openAutoSetup()">Sender settings</button></div>` : ""}
         </div>`;
@@ -4901,6 +5053,7 @@
       try {
         const r = await autoCall({ action: "test" }, { autoUrl: url, autoSecret: state.settings.autoSecret });
         state.settings.autoUrl = url;
+        state.settings.autoV = r.v || 1;
         saveState();
         el.textContent = r.running ? "Connected! A test email is on its way to " + r.me + "." : "Connected, but the timer isn't running. In Google, choose the setup function and press Run, then test again.";
         renderAll();
@@ -4926,18 +5079,53 @@
       if (!d) return;
       ensureDealSteps(d);
       const m = messageFor(d, kind);
+      const optLast = kind === "option" ? optionEnd(getActiveDeal()) : null;
+      if (optLast && daysUntil(optLast) !== 0) {
+        m.subject = m.subject.replace("Today is the last day of your option period", "Your option period ends " + formatDate(optLast));
+        m.body = m.body.replace(/that TODAY is the last day of your option period on (.*?)\. It ends at 5:00 PM \((.*?)\)\./, "that your option period on $1 ends $2 at 5:00 PM.");
+      }
       if (!m) return;
       _composeStep = stepId || null;
       document.getElementById("cmp-to").value = m.to;
       document.getElementById("cmp-phone").value = m.phone;
       document.getElementById("cmp-subject").value = m.subject;
       document.getElementById("cmp-body").value = m.body;
+      _composeHtml = m.html || "";
+      const canSend = autoReady() && (state.settings.autoV || 1) >= 2;
+      document.getElementById("cmp-design").srcdoc = _composeHtml;
+      document.getElementById("cmp-design-wrap").classList.toggle("hidden", !_composeHtml);
+      document.getElementById("cmp-copy-design").classList.toggle("hidden", !_composeHtml);
+      document.getElementById("cmp-send").classList.toggle("hidden", !canSend);
+      document.getElementById("cmp-body-label").textContent = _composeHtml ? "Plain Text Version (for texting; changes here don't change the design)" : "Message";
+      document.getElementById("cmp-design-note").textContent = canSend ? "Send Now sends this design from your Gmail." : "To send this design yourself: press Copy Design, then paste it into a new Gmail message on a computer. The Email button opens the plain text version.";
       document.getElementById("cmp-done").classList.toggle("hidden", !_composeStep);
       openModal("modal-compose");
     }
     function openStepMessage(stepId) {
       const st = ensureDealSteps(getActiveDeal()).find(x => x.id === stepId);
       if (st && st.msg) openComposer(st.msg, stepId);
+    }
+    let _composeHtml = "";
+    async function copyDesign() {
+      const text = document.getElementById("cmp-body").value;
+      if (hasBlanks(text)) { showToast("Fill in the missing details on the deal first."); return; }
+      try {
+        await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([_composeHtml], { type: "text/html" }), "text/plain": new Blob([text], { type: "text/plain" }) })]);
+        showToast("Design copied. Paste it into a new Gmail message.");
+      } catch (e) { showToast("This browser couldn't copy the design. Try Chrome on a computer."); }
+    }
+    async function composeSendNow() {
+      const v = id => document.getElementById(id).value, to = v("cmp-to").trim(), btn = document.getElementById("cmp-send");
+      if (!/^\S+@\S+\.\S+$/.test(to)) { showToast("Enter one email address."); return; }
+      if (hasBlanks(v("cmp-body"))) { showToast("Fill in the blanks in [brackets] first."); return; }
+      if (!confirm(`Send this email to ${to} now, from your Gmail?`)) return;
+      btn.disabled = true;
+      try {
+        await autoCall({ action: "send", item: { to, subject: v("cmp-subject"), body: v("cmp-body"), html: _composeHtml, name: (state.settings.signature || "").split(",")[0].trim() } });
+        composeMarkDone();
+        showToast("Email sent to " + to + ". You'll get a copy.");
+      } catch (e) { showToast("Couldn't confirm it was sent. Check your Gmail Sent folder before trying again."); }
+      btn.disabled = false;
     }
     function composeMarkDone() {
       closeModal("modal-compose");
@@ -4972,7 +5160,7 @@
     function openTemplatesModal() {
       const d = getActiveDeal();
       const list = [["congrats", "Under Contract Congrats"], ["title", "Title Company Introduction"], ["lender", "Lender Introduction"], ["inspection", "Upcoming Inspection"],
-        ["option", "Option Period Ending Soon"], ["appraisal", "Upcoming Appraisal"], ["update", "Client Status Update"], ["closing", "Approaching Closing"],
+        ["option", "Option Period Ending"], ["appraisal", "Upcoming Appraisal"], ["update", "Client Status Update"], ["closing", "Approaching Closing"],
         ["post", "Post-Closing Thank You"], ["review", "Review Request"], ["filter", "Air Filter Reminder"], ["homestead", "Homestead Exemption Reminder"], ["anniversary", "Home Anniversary"]]
         .filter(([k]) => d && !((k === "lender" || k === "appraisal") && isCash(d)) && !(k === "option" && !optionEnd(d)) && !((k === "homestead" || k === "filter") && isSellerSide(d)));
       document.getElementById("templates-modal-body").innerHTML = d ? `<div class="muted" style="margin-bottom:8px;">Filled in for ${escapeHtml(d.address)}</div>` + list.map(([k, title]) => `
