@@ -715,6 +715,7 @@
           <label>Zillow Review Link</label>
           <input type="text" id="cfg-zillow" placeholder="https://www.zillow.com/reviews/write/..." />
         </div>
+        <div class="form-group full"><label><input type="checkbox" id="cfg-ideas" /> Include the writing ideas in the review email</label></div>
         <div class="form-group full"><label>How Clients Can Pay Earnest Money and Option Fee</label><input type="text" id="cfg-payform" placeholder="e.g. Personal check or cashier's check" /></div>
         <div class="form-group full"><label>Send the Approaching Closing Email This Many Days Before Closing</label><input type="number" min="1" max="30" id="cfg-closingdays" /></div>
         <div class="form-group full">
@@ -1124,30 +1125,34 @@
         </div>
         <div class="clause-box">
           <div class="clause-title"><span>3. Client Emails &amp; Your Option Alerts</span><span class="pill pill-blue">Sub-Tab 2</span></div>
-          <p><strong>📨 Emails &amp; Alerts for This Deal</strong> lists what goes out and when. Press <strong>Preview</strong> to read any of them.<br>• <strong>Congratulations:</strong> goes out the number of hours you choose after you turn on sending. Weekend days count toward the earnest money and option fee deadline; only a last day on a weekend or legal holiday moves to the next business day.<br>• <strong>Inspection (buyers):</strong> goes out 24 hours before. Enter the inspection date and time in the timeline.<br>• <strong>Option period:</strong> you're alerted at 9 AM the day before and 3 PM on the last day. Buyers get an email at 10 AM on the last day.<br>• <strong>Appraisal (financed buyers):</strong> you send it when you know the date.<br>• <strong>Approaching closing:</strong> goes out 3 days before unless you change it in section 6. First enter the closing time and the final walk through date and time in the timeline, and check the title office address.</p>
+          <p><strong>📨 Emails &amp; Alerts for This Deal</strong> lists what goes out and when. Press <strong>Preview</strong> to read any of them.<br>• <strong>Congratulations:</strong> goes out the number of hours you choose after you turn on sending. Weekend days count toward the earnest money and option fee deadline; only a last day on a weekend or legal holiday moves to the next business day.<br>• <strong>Inspection (buyers):</strong> goes out 24 hours before. Enter the inspection date and time in the timeline.<br>• <strong>Option period:</strong> you're alerted at 9 AM the day before and 3 PM on the last day. Buyers get an email at 10 AM on the last day.<br>• <strong>Appraisal (financed buyers):</strong> you send it when you know the date.<br>• <strong>Approaching closing:</strong> goes out 7 days before unless you change it in section 7. If the closing time or address is missing then, it goes out at 10 AM the morning after you add it. First enter the closing time and the final walk through date and time in the timeline, and check the title office address.</p>
         </div>
         <div class="clause-box">
           <div class="clause-title"><span>4. Flyer Designs</span><span class="pill pill-blue">Sub-Tab 2</span></div>
           <p>These emails use your flyer designs, filled in from the deal:<br>• <strong>Under contract:</strong> buyers on 1-4 resale and new home contracts, and sellers on 1-4 resale.<br>• <strong>Approaching closing:</strong> financed buyers on 1-4 resale and new home contracts, and sellers on 1-4 resale.<br>All other emails are plain text. To fix something in a design, correct it on the deal; editing the text box in the preview only changes the plain text version. To send a design, use automatic sending, <strong>⚡ Send Now</strong>, or <strong>🎨 Copy Design</strong> and paste it into a new Gmail message on a computer. The <strong>Email</strong> and <strong>Text</strong> buttons use the plain text version.</p>
         </div>
         <div class="clause-box">
-          <div class="clause-title"><span>5. Automatic Sending &amp; Send Now</span><span class="pill pill-blue">Sub-Tab 2</span></div>
-          <p>Press <strong>⚡ Set Up Automatic Sending</strong> and follow the steps once, on a computer. Then check <strong>Send automatically</strong> on each deal you want; it stays off until you do. Emails go out from your Gmail even when this app is closed, and you get a copy of each.<br>• <strong>Send Now</strong> appears in the preview after setup. It emails the client right away.<br>• If a detail is missing, the list shows what it needs and that email waits.<br>• If the list says your sender has the older code, press <strong>Update It</strong> and follow the <strong>Already set up?</strong> steps.<br>• The setup stays on this device and isn't part of the JSON backup, so use one device for sending.<br>• Without the setup, you send each email yourself.</p>
+          <div class="clause-title"><span>5. Google Connection</span><span class="pill pill-blue">Sub-Tab 2</span></div>
+          <p>Press <strong>⚡ Connect Google</strong> and follow the steps once, on a computer, signed in to the Gmail clients should hear from. It turns on:<br>• <strong>Automatic emails:</strong> check <strong>Send automatically</strong> on each deal you want. It stays off until you do, and you get a copy of each email. If a detail is missing, the list shows what it needs and that email waits.<br>• <strong>Send Now:</strong> appears in the preview and emails the client right away.<br>• <strong>Deadline alerts to you:</strong> 9 AM the day before and 9 AM that day for each contract deadline, on every open deal.<br>• <strong>Morning email:</strong> between 7 and 8 AM, one list of what's due, overdue and coming up on all open deals.<br>• <strong>Backup:</strong> your deals save to your Google Drive when they change, with a dated copy each night in the <strong>Google Me TC Backups</strong> folder, kept 30 days. To go back to one, download it and use <strong>Menu ▾ → Import JSON</strong>.<br>• <strong>Your other devices:</strong> press <strong>Sender settings → Copy Link for Another Device</strong> and open it there. Each device stays connected; nobody signs in. If a browser is ever cleared, open the link again and the deals come back. On an iPhone, add the app to the Home Screen, open it from there, and paste the link into the <strong>Web App URL</strong> box. Inspection photos stay on the device where you uploaded the report. If two people change the same thing at once, the last one to save wins.<br>If the app says your Google code is an older version, press <strong>Update It</strong>.</p>
         </div>
         <div class="clause-box">
-          <div class="clause-title"><span>6. Email Settings</span><span class="pill pill-blue">⚙ Split &amp; TC</span></div>
-          <p>Set these once under <strong>⚙ Split &amp; TC</strong>: your signature, your Google and Zillow review links, how clients can pay the earnest money and option fee, and how many days before closing the approaching closing email goes out. The hours for the congratulations email are on the automatic sending setup screen.</p>
+          <div class="clause-title"><span>6. Weekly Client Update</span><span class="pill pill-blue">Sub-Tab 2</span></div>
+          <p>A week after a deal starts, and every week after, <strong>Weekly client update is ready</strong> appears on the Timeline. Press <strong>Review &amp; Send</strong>, change what you like, and send it. Nothing goes out until you do. <strong>Skip This Week</strong> moves it to next week.</p>
         </div>
         <div class="clause-box">
-          <div class="clause-title"><span>7. After Closing</span><span class="pill pill-blue">Sub-Tab 5</span></div>
-          <p>Change the status to <strong>Closed</strong> to start the post-closing emails: driver's license and review request after 1 day, homestead exemption after 1 week, air filter after 1 month and then every 3 months. Add your Google and Zillow review links under <strong>⚙ Split &amp; TC</strong> first.</p>
+          <div class="clause-title"><span>7. Email Settings</span><span class="pill pill-blue">⚙ Split &amp; TC</span></div>
+          <p>Set these once under <strong>⚙ Split &amp; TC</strong>: your signature, your Google and Zillow review links, whether the review email includes the writing ideas, how clients can pay the earnest money and option fee, and how many days before closing the approaching closing email goes out. The hours for the congratulations email are on the Google Connection screen, along with where replies and your alerts go.</p>
         </div>
         <div class="clause-box">
-          <div class="clause-title"><span>8. Home Inspection Report Reader</span><span class="pill pill-gold">Sub-Tab 3</span></div>
+          <div class="clause-title"><span>8. After Closing</span><span class="pill pill-blue">Sub-Tab 5</span></div>
+          <p>Change the status to <strong>Closed</strong> to start the post-closing emails: driver's license at 10 AM and the review request at 2 PM the day after closing, homestead exemption after 1 week, air filter after 1 month and then every 3 months. Add your Google and Zillow review links under <strong>⚙ Split &amp; TC</strong> first.</p>
+        </div>
+        <div class="clause-box">
+          <div class="clause-title"><span>9. Home Inspection Report Reader</span><span class="pill pill-gold">Sub-Tab 3</span></div>
           <p>Upload a raw inspection <code>.pdf</code> / <code>.txt</code> or paste its text. On the standard Texas report it uses the items the inspector marked <strong>Deficient</strong>. Edit the wording, add costs, track what was agreed, then click <strong>Repair Request</strong>, or <strong>With Photos</strong> for a version to print or save as a PDF. Tap a photo to enlarge it or move it to another issue. Always compare the list with the report.</p>
         </div>
         <div class="clause-box">
-          <div class="clause-title"><span>9. Install App, Dark Mode, PIN Lock &amp; BG Photo</span><span class="pill pill-green">Header</span></div>
+          <div class="clause-title"><span>10. Install App, Dark Mode, PIN Lock &amp; BG Photo</span><span class="pill pill-green">Header</span></div>
           <p>Use <strong>🌙 Dark</strong> for Dark Mode, <strong>🔒 Lock</strong> for a local 4-digit PIN, and <strong>Menu ▾</strong> for Install App instructions, Templates, Left/Right-Hand layout, Background Photo, and JSON Backup/Restore.</p>
         </div>
       </div>
@@ -1212,20 +1217,23 @@
   <!-- Automatic Sending Setup -->
   <div class="modal-backdrop" id="modal-auto">
     <div class="modal" style="max-width:640px;">
-      <h3>⚡ Automatic Sending</h3>
-      <p class="muted" style="margin-bottom:10px;">A small free script in your own Google account sends the emails from your Gmail, even when this app is closed. Set it up once, on a computer.</p>
+      <h3>⚡ Google Connection</h3>
+      <p class="muted" style="margin-bottom:10px;">A small free script in your own Google account sends your emails, saves your deals to your Google Drive every time they change, keeps your devices matched, and emails you each morning. Set it up once, on a computer.</p>
       <ol style="font-size:13px; line-height:1.6; padding-left:20px; margin-bottom:12px;">
         <li><button class="btn btn-sm btn-gold" onclick="copyAutoScript()">📋 Copy the Code</button></li>
-        <li>Open <a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">script.google.com</a>, signed in to the Gmail you want to send from.</li>
+        <li>Open <a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">script.google.com</a>, signed in to <strong>the Gmail clients should hear from</strong>. Check the picture in the top corner: every email comes from that account.</li>
         <li>Delete what's in the box, paste the code, and press <strong>Save</strong> (the disk).</li>
-        <li>At the top, choose <strong>setup</strong> in the function list and press <strong>Run</strong>. Allow the permissions. If Google warns that it hasn't verified the app, that's because the app is yours: choose <strong>Advanced</strong>, then <strong>Go to</strong> the project.</li>
+        <li>At the top, choose <strong>setup</strong> in the function list and press <strong>Run</strong>. Allow the permissions: sending email, running on a timer, and Google Drive for your saved deals. If Google warns that it hasn't verified the app, that's because the app is yours: choose <strong>Advanced</strong>, then <strong>Go to</strong> the project.</li>
         <li>Press <strong>Deploy → New deployment</strong>. Pick the type <strong>Web app</strong>, set Execute as <strong>Me</strong> and Who has access <strong>Anyone</strong>, then press <strong>Deploy</strong>.</li>
         <li>Copy the <strong>Web app URL</strong> and paste it here:</li>
       </ol>
-      <div class="clause-box" style="font-size:12.5px;"><strong>Already set up?</strong> To update it: copy the code, open your project at <a href="https://script.google.com/home" target="_blank" rel="noopener">script.google.com</a>, replace everything in the box and press <strong>Save</strong>. Then press <strong>Deploy → Manage deployments</strong>, the pencil, choose <strong>New version</strong> under Version, and press <strong>Deploy</strong>. The URL stays the same. Come back and press <strong>Save &amp; Test</strong>.</div>
+      <div class="clause-box" style="font-size:12.5px;"><strong>Already set up?</strong> To update it: copy the code, open your project at <a href="https://script.google.com/home" target="_blank" rel="noopener">script.google.com</a>, replace everything in the box and press <strong>Save</strong>. Choose <strong>setup</strong>, press <strong>Run</strong> and allow the permissions again. Then press <strong>Deploy → Manage deployments</strong>, the pencil, choose <strong>New version</strong> under Version, and press <strong>Deploy</strong>. The URL stays the same. Come back and press <strong>Save &amp; Test</strong>.<br><strong>Changing to a different Gmail?</strong> Press <strong>Turn Off</strong> below, then follow steps 1 to 6 signed in to the new one.</div>
       <div class="form-grid">
-        <div class="form-group full"><label>Web App URL</label><input type="text" id="auto-url" placeholder="https://script.google.com/macros/s/.../exec" /></div>
+        <div class="form-group full"><label>Web App URL (or Paste a Connection Link)</label><input type="text" id="auto-url" placeholder="https://script.google.com/macros/s/.../exec" /></div>
         <div class="form-group full"><label>Send the Congratulations Email This Many Hours After I Turn It On</label><input type="number" min="0" id="auto-hours" /></div>
+        <div class="form-group"><label>Client Replies Go To (Optional)</label><input type="email" id="auto-reply" placeholder="Same Gmail" /></div>
+        <div class="form-group"><label>Send My Alerts and Morning Email To</label><input type="text" id="auto-alerts" placeholder="Same Gmail" /></div>
+        <div class="form-group full"><button class="btn btn-sm" onclick="deviceLink()">📱 Copy Link for Another Device</button><div class="muted" style="font-size:12px; margin-top:4px;">Open it on your phone or your partner's device to see the same deals. It stays connected after that. On an iPhone, add the app to the Home Screen first, open it from there, and paste the link in the box above; Safari by itself can clear it if you don't visit for a week. Treat it like a password: anyone who has it can see every deal.</div></div>
       </div>
       <div id="auto-status" role="status" style="font-size:12.5px; font-weight:600; min-height:20px;"></div>
       <div class="modal-actions" style="flex-wrap:wrap;">
@@ -1245,7 +1253,7 @@
         <div class="form-group"><label>Email To</label><input type="text" id="cmp-to" placeholder="name@example.com" /></div>
         <div class="form-group"><label>Text To</label><input type="text" id="cmp-phone" placeholder="(806) 555-0100" /></div>
         <div class="form-group full"><label>Subject (Email Only)</label><input type="text" id="cmp-subject" /></div>
-        <div class="form-group full hidden" id="cmp-design-wrap"><label>Designed Email</label><iframe id="cmp-design" sandbox="" title="Designed email preview" style="width:100%; height:430px; border:1px solid var(--border); border-radius:8px; background:#fff;"></iframe>
+        <div class="form-group full hidden" id="cmp-design-wrap"><label>Designed Email</label><div id="cmp-design" tabindex="0" role="region" aria-label="Designed email preview" style="width:100%; height:430px; overflow:auto; border:1px solid var(--border); border-radius:8px; background:#CDD2B0;"></div>
           <div class="muted" id="cmp-design-note" style="font-size:12px; margin-top:4px;"></div></div>
         <div class="form-group full"><label id="cmp-body-label">Message</label><textarea id="cmp-body" rows="12"></textarea></div>
       </div>
@@ -1287,7 +1295,9 @@
       isCapped: false,
       capRemaining: 12000,
       capEndDate: "2027-09-01",
-      tcFee: 350
+      tcFee: 350,
+      closingDays: 7,
+      leadV: 1
     };
 
     const DEMO_DEALS = [
@@ -1482,6 +1492,8 @@
       const safeId = (v, fb) => String(v || fb).replace(/[^\w-]/g, "") || fb;
       const out = Object.assign(defaultState(), p);
       out.settings = Object.assign({}, DEFAULT_SETTINGS, p.settings || {});
+      // The closing email used to default to 3 days, too late for the Closing Disclosure deadline
+      if (p.settings && !p.settings.leadV) { out.settings.closingDays = 7; out.settings.leadV = 1; }
       out.selectedDealId = safeId(p.selectedDealId, "none");
       out.deals = p.deals.filter(d => d && typeof d === "object").map((d, i) => {
         d.id = safeId(d.id, "deal-import-" + i);
@@ -1534,15 +1546,23 @@
 
     // One-step undo for delete, reset and import (kept in memory until the app closes)
     let _undoSnapshot = null;
+    let _undoLabel = "";
     function keepUndo(label) {
       _undoSnapshot = JSON.stringify(state);
+      _undoLabel = label;
       const b = document.getElementById("btn-undo");
       b.textContent = "↩ Undo " + label;
       b.classList.remove("hidden");
     }
     function undoLast() {
       if (!_undoSnapshot) return;
-      state = JSON.parse(_undoSnapshot);
+      const old = JSON.parse(_undoSnapshot);
+      if (_undoLabel === "Delete") {
+        // Put back only the deleted deal, so newer changes to the others stay
+        state.deals = old.deals.filter(d => !state.deals.some(x => x.id === d.id) && (state.deletedDeals || []).slice(-1)[0] === d.id).concat(state.deals);
+        state.deletedDeals = (state.deletedDeals || []).slice(0, -1);
+        state.selectedDealId = old.selectedDealId;
+      } else state = old;
       state.deals.forEach(d => { d.mailHash = ""; });
       _undoSnapshot = null;
       document.getElementById("btn-undo").classList.add("hidden");
@@ -1718,7 +1738,10 @@
     function updateBackupIndicator() {
       const el = document.getElementById("backup-indicator");
       if (!el) return;
-      if (state.lastBackupAt) {
+      if (cloudReady()) {
+        el.textContent = state.autoError ? "Not saved to Google" : _cloudAt ? "Saved to Google " + new Date(_cloudAt).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "Saving to Google...";
+        el.className = "pill " + (state.autoError ? "pill-red" : "pill-green");
+      } else if (state.lastBackupAt) {
         el.textContent = `Backed up ${state.lastBackupAt}`;
         el.className = "pill pill-green";
       } else {
@@ -1975,12 +1998,12 @@
       });
       steps.forEach((st, i) => { st.num = i + 1; });
       d.steps = steps;
-      d.stepsV = 4;
+      d.stepsV = 5;
       return { moved, kept };
     }
 
     function ensureDealSteps(d) {
-      if (d.stepsV !== 4 || !Array.isArray(d.steps) || !d.steps.length) {
+      if (d.stepsV !== 5 || !Array.isArray(d.steps) || !d.steps.length) {
         syncSteps(d);
         if (d.id === "deal-3") d.steps.forEach(st => { st.status = "Done"; });
       }
@@ -2755,15 +2778,16 @@
       const n = d.nurture = d.nurture || {};
       const f = n.follow = n.follow || {};
       if (!d.closingDate) return f;
-      const auto = { gift: d.closingDate, post: toIso(addDays(d.closingDate, 1)), homestead: toIso(addDays(d.closingDate, 7)), filter1: addMonths(d.closingDate, 1), filter: addMonths(d.closingDate, 3), anniversary: addMonths(d.closingDate, 12) };
-      delete f.review; // now part of the day-after email
+      const auto = { gift: d.closingDate, post: toIso(addDays(d.closingDate, 1)), review: toIso(addDays(d.closingDate, 1)), homestead: toIso(addDays(d.closingDate, 7)), filter1: addMonths(d.closingDate, 1), filter: addMonths(d.closingDate, 3), anniversary: addMonths(d.closingDate, 12) };
       Object.keys(auto).forEach(id => {
         if (!f[id]) {
           // Older versions kept these as typed text
           const old = id === "homestead" ? n.homesteadReminder : "";
           const parsed = old && /\d{4}/.test(old) ? new Date(old) : null;
           const due = parsed && !isNaN(parsed.getTime()) && toIso(parsed) > d.closingDate ? toIso(parsed) : auto[id];
-          f[id] = { due, auto: auto[id], done: false, na: isSellerSide(d) && ["homestead", "filter1", "filter"].includes(id) || id === "homestead" && /n\/a/i.test(old || "") };
+          // The day-after email used to ask for the review, so a file that already sent it is finished
+          const asked = id === "review" && (d.steps || []).some(q => q.id === "s27" && q.status === "Done");
+          f[id] = { due, auto: auto[id], done: asked, na: isSellerSide(d) && ["homestead", "filter1", "filter"].includes(id) || id === "homestead" && /n\/a/i.test(old || "") };
         } else {
           if (f[id].due === f[id].auto) f[id].due = auto[id];
           f[id].auto = auto[id];
@@ -2771,7 +2795,7 @@
       });
       return f;
     }
-    const FOLLOW_TITLES = { gift: "Closing gift", post: "Day after closing: thank-you, driver's license and review", homestead: "1 week: file homestead exemption", filter1: "1 month: change the air filter", filter: "Every 3 months: change the air filter", anniversary: "Home anniversary" };
+    const FOLLOW_TITLES = { gift: "Closing gift", post: "Day after closing: thank-you and driver's license", review: "Day after closing: ask for a review", homestead: "1 week: file homestead exemption", filter1: "1 month: change the air filter", filter: "Every 3 months: change the air filter", anniversary: "Home anniversary" };
     const FOLLOW_REPEAT = { filter: 3, anniversary: 12 }; // months
     // Same day in a later month, or that month's last day if it is shorter
     function addMonths(iso, n) {
@@ -4610,7 +4634,7 @@
       const d = getActiveDeal();
       if (!d) return;
       const copy = JSON.parse(JSON.stringify(d));
-      Object.assign(copy, { autoSend: false, mailSent: {}, mailMissed: {}, mailHash: "", createdAt: Date.now(), autoSince: 0 });
+      Object.assign(copy, { autoSend: false, mailSent: {}, mailMissed: {}, mailHash: "", createdAt: Date.now(), autoSince: 0, weekly: null, closeReady: 0 });
       copy.id = "deal-" + Date.now();
       copy.address = d.address + " (Copy)";
       state.deals.unshift(copy);
@@ -4626,6 +4650,7 @@
       if (!confirm(`Delete ${d.address}?\n\nYou can undo this from the Menu until you close the app.`)) return;
       keepUndo("Delete");
       state.deals = state.deals.filter(x => x.id !== d.id);
+      state.deletedDeals = (state.deletedDeals || []).filter(x => x !== d.id).concat(d.id);
       state.selectedDealId = state.deals[0]?.id || null;
       saveState();
       renderAll();
@@ -4643,6 +4668,7 @@
       document.getElementById("cfg-signature").value = state.settings.signature || "";
       document.getElementById("cfg-google").value = state.settings.googleReview || "";
       document.getElementById("cfg-zillow").value = state.settings.zillowReview || "";
+      document.getElementById("cfg-ideas").checked = state.settings.reviewIdeas !== false;
       document.getElementById("cfg-payform").value = state.settings.payForm || "";
       document.getElementById("cfg-closingdays").value = closingLead();
       openModal("modal-commission");
@@ -4658,9 +4684,10 @@
       const asLink = id => { const v = document.getElementById(id).value.trim(); return !v || /^https?:\/\//i.test(v) ? v : "https://" + v; };
       state.settings.googleReview = asLink("cfg-google");
       state.settings.zillowReview = asLink("cfg-zillow");
+      state.settings.reviewIdeas = document.getElementById("cfg-ideas").checked;
       state.settings.payForm = document.getElementById("cfg-payform").value.trim();
       const leadWas = closingLead();
-      state.settings.closingDays = Number(document.getElementById("cfg-closingdays").value) || 3;
+      state.settings.closingDays = Number(document.getElementById("cfg-closingdays").value) || 7;
       if (closingLead() !== leadWas) state.deals.forEach(d => { ensureDealSteps(d); syncSteps(d); });
       state.settings.signature = document.getElementById("cfg-signature").value.trim();
       state.settings.tcFee = Math.max(0, Number(document.getElementById("cfg-tc-fee").value) || 0);
@@ -4791,7 +4818,7 @@
         foot: `Before you wire any money, call ${title} at a phone number you trust. Never rely on wiring instructions, or changes to them, that come by email or text.`
       };
     }
-    function closingLead() { return Math.min(30, Math.max(1, Math.round(numOr(state.settings.closingDays, 3)) || 3)); }
+    function closingLead() { return Math.min(30, Math.max(1, Math.round(numOr(state.settings.closingDays, 7)) || 7)); }
     function flyerText(f, d) {
       return `Hi ${d.clients},\n\n${/!$/.test(f.heading) ? f.heading + " " + f.sub + ":" : f.heading.toUpperCase() + "\n" + f.sub + "\nProperty:"} ${d.address}\n\n` + f.cards.map(c => c.h.toUpperCase() + "\n" + (c.rows || []).map(r => `${r[0]}: ${r[1]}`).concat(c.p || [], (c.list || []).map(x => "\u2022 " + x.replace(/^\*\*/, "")), c.note ? ["IMPORTANT: " + c.note] : []).join("\n")).join("\n\n")
         + `\n\n${f.foot}` + (state.settings.signature ? "\n\n" + state.settings.signature : "");
@@ -4809,6 +4836,46 @@
         + `</div><div style="font-family:${sans};font-size:13px;line-height:19px;color:#111111;padding:10px 12px;text-align:left;">${e(f.foot)}${state.settings.signature ? `<br><br><b>${e(state.settings.signature)}</b>` : ""}</div></div></td></tr></table></body></html>`;
     }
 
+    // "Marcus & Elena Vance" -> "Marcus & Elena". Companies and trusts keep the full name.
+    function firstNames(clients) {
+      const all = String(clients || "").trim();
+      if (!all || /\b(LLC|L\.L\.C|INC|CORP|COMPANY|LP|LTD|TRUST|TRUSTEE|ESTATE|PROPERTIES|HOMES)\b/i.test(all)) return all || "there";
+      const nice = w => w === w.toUpperCase() && w.length > 1 && !/\./.test(w) ? w.split("-").map(x => x[0] + x.slice(1).toLowerCase()).join("-") : w;
+      const last = all.match(/^([A-Za-z'\u2019-]+),\s*([A-Za-z'\u2019-]+)(?:\s+[A-Za-z]\.?)?$/);
+      if (last) return nice(last[2]);
+      const list = all.split(/\s*(?:&|\band\b|,|;|\/)\s*/i).map(p => p.replace(/^(?:mr|mrs|ms|miss|dr)\.?\s+/i, "").trim().split(/\s+/)[0]).filter(x => x && !/^(jr|sr|i{2,3}|iv)\.?$/i.test(x)).map(nice);
+      return list.length < 2 ? list[0] || all : list.slice(0, -1).join(", ") + " & " + list[list.length - 1];
+    }
+    // Tess's wording. The name, buy or sell, and links come from the deal and settings.
+    function reviewEmail(d) {
+      const google = state.settings.googleReview, zillow = state.settings.zillowReview;
+      const sites = google && !zillow ? "on Google" : zillow && !google ? "on Zillow" : "on both Google and Zillow";
+      const verb = isSellerSide(d) ? "sell" : /BUYER/.test(d.repType || "") ? "buy" : "buy or sell";
+      const links = [["\u2b50 Leave a Google Review", google], ["\u2b50 Leave a Zillow Review", zillow]].filter(l => l[1]);
+      const ideas = state.settings.reviewIdeas === false ? [] : [
+        ["p", "If you're wondering what to write, here are a few ideas to get you started."],
+        ["ul", [`What city or town did you ${verb} your home in?`, "What was your experience working with me?", "Was there anything I did that you were particularly pleased with?", "Was there a challenge along the way that I helped you navigate?", "What would you tell someone considering working with me?"]]];
+      const parts = [
+        ["p", `Hi ${firstNames(d.clients)}!`],
+        ["p", "Now that we've made it to the finish line, I have one last favor to ask!"],
+        ["p", "So much of my business comes from referrals and online reviews from people just like you. When someone is looking for a Realtor, hearing about your experience can make a huge difference in deciding who they want in their corner."],
+        ["p", `If you have a few minutes, I would greatly appreciate you leaving me an honest review ${sites}.`],
+        ...ideas,
+        ["p", "You don't have to write a novel, although I certainly won't complain if you do! \ud83d\ude09"],
+        ["p", "If writing isn't your thing, it's perfectly okay to use ChatGPT or Claude to help put your thoughts into words. Just tell it about your actual experience working with me and have it help you organize your thoughts. Make sure the finished review reflects your own experience and opinions."],
+        ["links", links],
+        ["p", "I know your time is valuable, and I truly appreciate you taking a few minutes out of your day to do this for me."],
+        ["p", "Thank you again for trusting me with such a significant chapter in your life. Just because we've closed doesn't mean you've gotten rid of me! I'm always a phone call or text away, whether you need a contractor recommendation, have a real estate question, or just want to know what the neighbor's house sold for."],
+        ["p", "Tess Hernandez, REALTOR\u00ae\nReside Real Estate Co."]
+      ];
+      const none = "[Add your review links under Split & TC]", e = escapeHtml;
+      const body = parts.map(([k, v]) => k === "p" ? v : k === "ul" ? v.map(x => "- " + x).join("\n") : v.length ? v.map(l => `${l[0]}:\n${l[1]}`).join("\n\n") : none).join("\n\n");
+      const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head><body style="margin:0;padding:0;background:#ffffff;"><div style="max-width:600px;margin:0 auto;padding:20px 16px;background:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:25px;color:#222222;text-align:left;">`
+        + parts.map(([k, v]) => k === "p" ? `<p style="margin:0 0 17px;">${e(v).replace(/\n/g, "<br>")}</p>` : k === "ul" ? `<ul style="margin:0 0 17px;padding-left:22px;">${v.map(x => `<li style="margin:0 0 5px;">${e(x)}</li>`).join("")}</ul>`
+          : v.length ? v.map(l => `<p style="margin:0 0 17px;"><a href="${e(l[1])}" style="color:#1a56db;font-weight:bold;">${e(l[0])}</a></p>`).join("") : `<p style="margin:0 0 17px;color:#B42318;">${e(none)}</p>`).join("").replace(/[\u{10000}-\u{10FFFF}]/gu, c => "&#" + c.codePointAt(0) + ";") + `</div></body></html>`;
+      return { subject: "Can I ask you a little favor?", body, html };
+    }
+
     function messageFor(d, kind) {
       const addr = d.address, street = addr.split(",")[0];
       const close = formatDate(parseLocalDate(d.closingDate));
@@ -4824,8 +4891,6 @@
       const closeStep = step("s24"), closeAt = closeStep && stepTime(closeStep) ? formatTime(closeStep.time) : "";
       const city = (addr.split(",")[1] || "").trim() || "West Texas";
       const links = [["Google", state.settings.googleReview], ["Zillow", state.settings.zillowReview]];
-      // Open-ended on purpose: Google doesn't allow asking people to put particular words in a review
-      const reviewAsk = `\n\nWould you take a minute to leave me a review? It helps other families in Lubbock and Brownfield find me.\n` + (links.some(l => l[1]) ? links.filter(l => l[1]).map(l => `\n${l[0]}: ${l[1]}`).join("") : "\n[Add your review links under Split & TC]");
       const M = {
         congrats: { ...client, subject: `Congratulations, you're under contract! ${street}`, body: hi + (seller
           ? `Congratulations! ${street} is officially under contract.\n\n${optionEnd(d) ? `• Buyer's option period ends: ${optionEndText(d)}\n` : ""}• Target closing: ${close}\n\nUntil the option period ends, the buyer can still cancel for any reason, so please keep the home ready for inspections.`
@@ -4839,11 +4904,11 @@
           : `HOW MUCH TO BRING\n${isCash(d) ? `This is a cash purchase, so ${title} will send you a settlement statement with the exact amount.` : "Please ask your lender for the exact amount you need to bring to closing."} Funds usually need to be a wire or cashier's check, so confirm which one ahead of time.\n\nBEFORE CLOSING\n• Bring a valid government photo ID\n• Set up utilities to start on closing day${isCash(d) ? "\n• Consider homeowner's insurance, even though no lender requires it" : "\n• Make sure your homeowner's insurance is in place\n• Review your Closing Disclosure and tell your lender right away if anything looks wrong"}`}\n\nIMPORTANT: Before wiring any money, call ${title} at a phone number you already trust. Never rely on wiring instructions, or changes to them, that come by email or text.` + sign },
         post: { ...client, subject: seller ? `Congratulations on your sale: ${street}` : `Congratulations on your new home!`, body: hi + (seller
           ? `Congratulations on the sale of ${street}! Thank you for trusting me with it.\n\nA quick reminder: if you've moved, Texas gives you 30 days to update the address on your driver's license. You can usually do it online at texas.gov.`
-          : `Congratulations on your new home in ${city}! Thank you for trusting me to help you get here.\n\nA quick reminder: if you're moving in, Texas gives you 30 days to update the address on your driver's license. You can usually do it online at texas.gov. Do this one soon, because you'll need it for your homestead exemption.`) + reviewAsk + `\n\nI'm always a call away.` + sign },
+          : `Congratulations on your new home in ${city}! Thank you for trusting me to help you get here.\n\nA quick reminder: if you're moving in, Texas gives you 30 days to update the address on your driver's license. You can usually do it online at texas.gov. Do this one soon, because you'll need it for your homestead exemption.`) + `\n\nI'm always a call away.` + sign },
         update: { ...client, subject: `Update on ${street}`, body: portalMessage(d) + sign },
         option: { ...client, subject: `Today is the last day of your option period: ${street}`, body: hi + (optionEnd(d) ? `This is a reminder that TODAY is the last day of your option period on ${street}. It ends at 5:00 PM (${longDate(optionEnd(d))}).\n\nUntil then, you can cancel for any reason. After that, that right is gone. If you have any concerns about the home or the repairs, please call me right away so we have time to act.\n\nIf you're happy to move forward, you don't need to do anything.` : "This file has no option period.") + sign },
         gift: { ...client, subject: `A small thank you`, body: hi + `Thank you again for trusting me with ${street}. I have a small gift for you. When is a good time to drop it off?` + sign },
-        review: { ...client, subject: `Would you share your experience?`, body: hi + `It was a pleasure working with you on ${street}.` + reviewAsk + `\n\nThank you!` + sign },
+        review: { ...client, ...reviewEmail(d) },
         filter: { ...client, subject: `Time to change your air filter`, body: hi + `A quick home tip: it's a good time to change the air filter at ${street}. A clean filter helps your system run better, especially with our West Texas dust. The size is printed on the edge of the old one.\n\nNeed a recommendation for an HVAC company or anything else for the house? Just ask.` + sign },
         homestead: { ...client, subject: `Don't forget your homestead exemption`, body: hi + `I hope you're settling in! If ${street} is your main home, now is a good time to file your Texas homestead exemption. It can lower your property taxes, and it's free.\n\n1. Make sure your Texas driver's license shows your new address. It has to match the house.\n2. Send the application and a copy of your license to your county appraisal district.\n\nThe general deadline is April 30, but there's no reason to wait. Watch out for letters from companies that charge a fee to file it for you.` + sign },
         anniversary: { ...client, subject: `Happy home anniversary!`, body: hi + `Happy anniversary at ${street}! I hope you're enjoying the home.\n\nIf you'd like to know what it's worth today, or you know someone thinking about moving, I'm always happy to help.` + sign },
@@ -4858,11 +4923,15 @@
       return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`;
     }
 
-    const AUTO_SCRIPT = "// I Close, Google Me TC - email sender. Runs in your own Google account.\n// 1) Run \"setup\" once.  2) Deploy as a web app.  Keep this code private: the line below is its password.\nvar SECRET = \"__SECRET__\";\nvar VERSION = 2;\n\nfunction setup() {\n  ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });\n  ScriptApp.newTrigger(\"sendDue\").timeBased().everyMinutes(5).create();\n}\n\n// Designed emails are long, so they are stored compressed\nfunction pack(o) { return \"z\" + Utilities.base64Encode(Utilities.gzip(Utilities.newBlob(JSON.stringify(o), \"text/plain\")).getBytes()); }\nfunction unpack(t) {\n  if (t.charAt(0) !== \"z\") return JSON.parse(t);\n  return JSON.parse(Utilities.ungzip(Utilities.newBlob(Utilities.base64Decode(t.slice(1)), \"application/x-gzip\")).getDataAsString(\"UTF-8\"));\n}\n\nfunction deliver(x) {\n  if (x.to === \"me\") { MailApp.sendEmail(me(), x.subject, x.body); return; }\n  var o = { bcc: me() };\n  if (x.name) o.name = x.name;\n  if (x.html) o.htmlBody = x.html;\n  MailApp.sendEmail(x.to, x.subject, x.body, o);\n}\n\nfunction me() { return Session.getEffectiveUser().getEmail(); }\n\nfunction reply(o) {\n  o.v = VERSION;\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock();\n  try {\n    var q = JSON.parse(e.postData.contents);\n    if (SECRET.length < 40 || q.secret !== SECRET) return reply({ ok: false, error: \"Wrong code\" });\n    lock.waitLock(20000);\n    var store = PropertiesService.getScriptProperties();\n    if (q.action === \"test\") {\n      MailApp.sendEmail(me(), \"Google Me TC: automatic sending works\", \"Your app is connected. Client emails will come from this address, and you'll get a copy of each one.\");\n      return reply({ ok: true, me: me(), running: ScriptApp.getProjectTriggers().length > 0 });\n    }\n    var all = store.getProperties();\n    if (q.action === \"send\") {\n      deliver(q.item);\n      return reply({ ok: true });\n    }\n    if (q.action === \"clear\") {\n      Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\") === 0) store.deleteProperty(k); });\n      return reply({ ok: true });\n    }\n    if (q.action === \"sync\") {\n      var deal = String(q.deal);\n      Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\" + deal + \"|\") === 0) store.deleteProperty(k); });\n      var add = {};\n      (q.items || []).forEach(function (x) {\n        var tail = deal + \"|\" + x.id + \"|\" + x.when;\n        if (!all[\"s|\" + tail]) add[\"q|\" + tail] = pack({ to: x.to, subject: x.subject, body: x.body, html: x.html || \"\", name: x.name || \"\", tries: 0 });\n      });\n      store.setProperties(add);\n      var sent = {}, missed = {};\n      Object.keys(all).forEach(function (k) {\n        var p = k.split(\"|\");\n        if (p[1] !== deal) return;\n        if (p[0] === \"s\") sent[p[2] + \"|\" + p[3]] = Number(all[k]);\n        if (p[0] === \"m\") missed[p[2]] = all[k];\n      });\n      return reply({ ok: true, sent: sent, missed: missed });\n    }\n    return reply({ ok: false, error: \"Unknown request\" });\n  } catch (err) {\n    return reply({ ok: false, error: String(err) });\n  } finally {\n    lock.releaseLock();\n  }\n}\n\nfunction sendDue() {\n  var lock = LockService.getScriptLock();\n  if (!lock.tryLock(20000)) return;\n  try {\n    var store = PropertiesService.getScriptProperties(), all = store.getProperties(), now = Date.now(), mine = me();\n    Object.keys(all).forEach(function (k) {\n      var p = k.split(\"|\"), when = Number(p[3] || 0);\n      // Forget old history after about 13 months\n      if ((p[0] === \"s\" || p[0] === \"m\") && now - when > 400 * 86400000) { store.deleteProperty(k); return; }\n      if (p[0] !== \"q\" || when > now) return;\n      var x = unpack(all[k]), tail = p.slice(1).join(\"|\");\n      store.deleteProperty(k);\n      // Never send a client something hours late, such as \"today is the last day\"\n      if (now - when > 3 * 3600000) {\n        store.setProperty(\"m|\" + tail, \"too late\");\n        MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"This was due earlier but could not go out on time, so it was not sent. Please contact the client yourself.\\n\\nTo: \" + x.to + \"\\n\\n\" + x.body);\n        return;\n      }\n      // Marked as sent first, so a crash can never send the same email twice\n      store.setProperty(\"s|\" + tail, String(now));\n      try {\n        deliver(x);\n      } catch (err) {\n        store.deleteProperty(\"s|\" + tail);\n        x.tries = (x.tries || 0) + 1;\n        if (x.tries < 3) store.setProperty(k, pack(x));\n        else {\n          store.setProperty(\"m|\" + tail, \"email error\");\n          try { MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"Google could not send this. Check the address: \" + x.to + \"\\n\\n\" + String(err)); } catch (e2) {}\n        }\n      }\n    });\n  } finally {\n    lock.releaseLock();\n  }\n}\n";
+    const AUTO_SCRIPT = "// I Close, Google Me TC - email sender, backup and sync. Runs in your own Google account.\n// 1) Run \"setup\" once.  2) Deploy as a web app.  Keep this code private: the line below is its password.\nvar SECRET = \"__SECRET__\";\nvar VERSION = 3;\nvar TZ = \"__TZ__\";\n\nfunction setup() {\n  ScriptApp.getProjectTriggers().forEach(function (t) { ScriptApp.deleteTrigger(t); });\n  ScriptApp.newTrigger(\"sendDue\").timeBased().everyMinutes(5).create();\n  ScriptApp.newTrigger(\"morningEmail\").timeBased().atHour(7).everyDays(1).inTimezone(TZ).create();\n  ScriptApp.newTrigger(\"dailyBackup\").timeBased().atHour(1).everyDays(1).inTimezone(TZ).create();\n  readData();\n}\n\n// Designed emails are long, so they are stored compressed\nfunction pack(o) { return \"z\" + Utilities.base64Encode(Utilities.gzip(Utilities.newBlob(JSON.stringify(o), \"text/plain\")).getBytes()); }\nfunction unpack(t) {\n  if (t.charAt(0) !== \"z\") return JSON.parse(t);\n  return JSON.parse(Utilities.ungzip(Utilities.newBlob(Utilities.base64Decode(t.slice(1)), \"application/x-gzip\")).getDataAsString(\"UTF-8\"));\n}\n\nfunction deliver(x) {\n  if (x.to === \"me\") { MailApp.sendEmail(x.alert || me(), x.subject, x.body); return; }\n  var o = { bcc: me() };\n  if (x.name) o.name = x.name;\n  if (x.reply) o.replyTo = x.reply;\n  if (x.html) o.htmlBody = x.html;\n  MailApp.sendEmail(x.to, x.subject, x.body, o);\n}\n\nfunction me() { return Session.getEffectiveUser().getEmail(); }\n\nfunction reply(o) {\n  o.v = VERSION;\n  return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);\n}\n\nfunction doPost(e) {\n  var lock = LockService.getScriptLock();\n  try {\n    var q = JSON.parse(e.postData.contents);\n    if (SECRET.length < 40 || q.secret !== SECRET) return reply({ ok: false, error: \"Wrong code\" });\n    lock.waitLock(20000);\n    var store = PropertiesService.getScriptProperties();\n    if (q.action === \"test\") {\n      MailApp.sendEmail(me(), \"Google Me TC: automatic sending works\", \"Your app is connected. Client emails will come from this address, and you'll get a copy of each one.\");\n      return reply({ ok: true, me: me(), running: ScriptApp.getProjectTriggers().length > 2, saved: !!readData() });\n    }\n    var all = store.getProperties();\n    if (q.action === \"send\") {\n      deliver(q.item);\n      return reply({ ok: true });\n    }\n    if (q.action === \"clear\") {\n      Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\") === 0) store.deleteProperty(k); });\n      return reply({ ok: true });\n    }\n    if (q.action === \"sync\") {\n      return reply(Object.assign({ ok: true }, queueDeal(store, all, String(q.deal), q.items || [])));\n    }\n    if (q.action === \"syncall\") {\n      var out = {};\n      (q.deals || []).forEach(function (d) { out[d.deal] = queueDeal(store, all, String(d.deal), d.items || []); });\n      return reply({ ok: true, deals: out });\n    }\n    if (q.action === \"data\") return reply(syncData(q));\n    return reply({ ok: false, error: \"Unknown request\" });\n  } catch (err) {\n    return reply({ ok: false, error: String(err) });\n  } finally {\n    lock.releaseLock();\n  }\n}\n\nfunction sendDue() {\n  var lock = LockService.getScriptLock();\n  if (!lock.tryLock(20000)) return;\n  try {\n    var store = PropertiesService.getScriptProperties(), all = store.getProperties(), now = Date.now(), mine = me();\n    Object.keys(all).forEach(function (k) {\n      var p = k.split(\"|\"), when = Number(p[3] || 0);\n      // Forget old history after about 13 months\n      if ((p[0] === \"s\" || p[0] === \"m\") && now - when > 400 * 86400000) { store.deleteProperty(k); return; }\n      if (p[0] !== \"q\" || when > now) return;\n      var x = unpack(all[k]), tail = p.slice(1).join(\"|\");\n      store.deleteProperty(k);\n      // Never send a client something hours late, such as \"today is the last day\"\n      if (now - when > 3 * 3600000) {\n        store.setProperty(\"m|\" + tail, \"too late\");\n        MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"This was due earlier but could not go out on time, so it was not sent. Please contact the client yourself.\\n\\nTo: \" + x.to + \"\\n\\n\" + x.body);\n        return;\n      }\n      // Marked as sent first, so a crash can never send the same email twice\n      store.setProperty(\"s|\" + tail, String(now));\n      try {\n        deliver(x);\n      } catch (err) {\n        store.deleteProperty(\"s|\" + tail);\n        x.tries = (x.tries || 0) + 1;\n        if (x.tries < 3) store.setProperty(k, pack(x));\n        else {\n          store.setProperty(\"m|\" + tail, \"email error\");\n          try { MailApp.sendEmail(mine, \"NOT SENT: \" + x.subject, \"Google could not send this. Check the address: \" + x.to + \"\\n\\n\" + String(err)); } catch (e2) {}\n        }\n      }\n    });\n  } finally {\n    lock.releaseLock();\n  }\n}\n\n// Makes a deal's waiting emails match the app. Writes only what changed.\nfunction queueDeal(store, all, deal, items) {\n  var want = {}, add = {}, once = {}, sent = {}, missed = {};\n  Object.keys(all).forEach(function (k) {\n    var p = k.split(\"|\");\n    if (p[1] !== deal) return;\n    if (p[0] === \"s\") { sent[p[2] + \"|\" + p[3]] = Number(all[k]); once[p[2]] = true; }\n    if (p[0] === \"m\") missed[p[2]] = all[k];\n  });\n  items.forEach(function (x) {\n    var tail = deal + \"|\" + x.id + \"|\" + x.when;\n    if (all[\"s|\" + tail] || (x.once && once[x.id])) return;\n    var v = pack({ to: x.to, subject: x.subject, body: x.body, html: x.html || \"\", name: x.name || \"\", reply: x.reply || \"\", alert: x.alert || \"\", tries: 0 });\n    want[\"q|\" + tail] = true;\n    if (all[\"q|\" + tail] !== v) add[\"q|\" + tail] = v;\n  });\n  Object.keys(all).forEach(function (k) { if (k.indexOf(\"q|\" + deal + \"|\") === 0 && !want[k]) store.deleteProperty(k); });\n  if (Object.keys(add).length) store.setProperties(add);\n  return { sent: sent, missed: missed };\n}\n\n// ---- Your deals, kept in one private file in your Google Drive ----\nfunction dataFile() {\n  var store = PropertiesService.getScriptProperties(), id = store.getProperty(\"f|data\");\n  if (id) {\n    try { var f = DriveApp.getFileById(id); if (!f.isTrashed()) return f; } catch (e) {}\n  }\n  var made = DriveApp.createFile(\"Google Me TC data (do not edit).json\", JSON.stringify({ gen: Utilities.getUuid(), rev: 0, items: {} }));\n  store.setProperty(\"f|data\", made.getId());\n  return made;\n}\nfunction readData() { return JSON.parse(dataFile().getBlob().getDataAsString(\"UTF-8\")); }\n\n// Each deal has a revision. A change is saved only if it was made to the latest one; otherwise the app merges and tries again.\nfunction syncData(q) {\n  var file = dataFile(), db = JSON.parse(file.getBlob().getDataAsString(\"UTF-8\")), same = q.gen === db.gen, saved = {}, back = {}, wrote = false;\n  if (same) (q.push || []).forEach(function (p) {\n    var cur = db.items[p.id];\n    if ((cur ? cur.rev : 0) !== p.base) { back[p.id] = true; return; }\n    db.items[p.id] = { rev: ++db.rev, data: p.data };\n    saved[p.id] = db.rev;\n    wrote = true;\n  });\n  if (wrote) file.setContent(JSON.stringify(db));\n  var items = Object.keys(db.items).filter(function (id) { return !saved[id] && (!same || back[id] || db.items[id].rev > q.since); })\n    .map(function (id) { return { id: id, rev: db.items[id].rev, data: db.items[id].data }; });\n  return { ok: true, gen: db.gen, rev: db.rev, saved: saved, items: items };\n}\n\n// One dated copy a day, for 30 days. The app's Import JSON can open these.\nfunction dailyBackup() {\n  var db = readData(), store = PropertiesService.getScriptProperties(), id = store.getProperty(\"f|folder\"), folder = null;\n  if (store.getProperty(\"f|backedup\") === db.gen + db.rev) return;\n  if (id) { try { folder = DriveApp.getFolderById(id); if (folder.isTrashed()) folder = null; } catch (e) { folder = null; } }\n  if (!folder) { folder = DriveApp.createFolder(\"Google Me TC Backups\"); store.setProperty(\"f|folder\", folder.getId()); }\n  var deals = [], st = db.items._settings;\n  Object.keys(db.items).forEach(function (k) { if (k !== \"_settings\" && db.items[k].data) deals.push(db.items[k].data); });\n  if (!deals.length) return;\n  folder.createFile(\"google-me-tc-backup-\" + Utilities.formatDate(new Date(), TZ, \"yyyy-MM-dd\") + \".json\", JSON.stringify({ deals: deals, settings: (st && st.data) || {} }));\n  store.setProperty(\"f|backedup\", db.gen + db.rev);\n  var old = [], it = folder.getFiles();\n  while (it.hasNext()) { var f = it.next(); if (/^google-me-tc-backup-/.test(f.getName())) old.push(f); }\n  old.sort(function (a, b) { return a.getName() < b.getName() ? 1 : -1; }).slice(30).forEach(function (f) { f.setTrashed(true); });\n}\n\nfunction morningEmail() {\n  var db = readData(), now = new Date(), day = function (n) { return Utilities.formatDate(new Date(now.getTime() + n * 86400000), TZ, \"yyyy-MM-dd\"); };\n  var today = day(0), week = day(7), all = PropertiesService.getScriptProperties().getProperties();\n  var esc = function (t) { return String(t).replace(/&/g, \"&amp;\").replace(/<\/g, \"&lt;\").replace(/>/g, \"&gt;\"); };\n  var pretty = function (iso) { var p = iso.split(\"-\"); return Utilities.formatDate(new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)), \"UTC\", \"EEE, MMM d\"); };\n  var html = \"\", text = \"\", nToday = 0, nLate = 0;\n  Object.keys(db.items).forEach(function (id) {\n    var d = db.items[id].data;\n    if (id === \"_settings\" || !d || String(d.stage || \"\").indexOf(\"Closed\") === 0) return;\n    var late = [], due = [], soon = [], lines = [];\n    (d.steps || []).forEach(function (s) {\n      if (!s.due || s.status === \"Done\" || s.status === \"N/A\" || s.due > week) return;\n      if (d.autoSend && /^(congrats|inspection|option|closing|post)$/.test(s.msg || \"\")) return;\n      (s.due < today ? late : s.due === today ? due : soon).push(s);\n    });\n    nToday += due.length; nLate += late.length;\n    var put = function (name, list) { if (list.length) lines.push([name, list.sort(function (a, b) { return a.due < b.due ? -1 : 1; }).map(function (s) { return s.title + (name === \"Due today\" ? \"\" : \" (\" + pretty(s.due) + \")\") + (s.hard ? \" - contract deadline\" : \"\"); }).slice(0, 8).concat(list.length > 8 ? [\"and \" + (list.length - 8) + \" more in the app\"] : [])]); };\n    put(\"Due today\", due); put(\"Overdue\", late); put(\"Next 7 days\", soon);\n    var mail = [];\n    Object.keys(all).forEach(function (k) {\n      var p = k.split(\"|\");\n      if (p[0] !== \"q\" || p[1] !== id || Utilities.formatDate(new Date(Number(p[3])), TZ, \"yyyy-MM-dd\") !== today) return;\n      var x = unpack(all[k]);\n      if (x.to !== \"me\") mail.push(x.subject + \" (\" + Utilities.formatDate(new Date(Number(p[3])), TZ, \"h:mm a\") + \")\");\n    });\n    if (mail.length) lines.push([\"Emails going to the client today\", mail]);\n    var last = Number((d.weekly || {}).at) || Number(d.createdAt) || Number(String(id).replace(/\\D/g, \"\")) || 0;\n    if (now.getTime() - last >= 6.5 * 86400000) lines.push([\"Weekly client update\", [\"Ready for you to review and send in the app\"]]);\n    if (!lines.length) return;\n    html += \"<h3 style='margin:18px 0 4px'>\" + esc(d.address) + \"<\/h3><div style='color:#555'>\" + esc(d.clients) + \"<\/div>\";\n    text += \"\\n\\n\" + d.address + \"\\n\" + d.clients;\n    lines.forEach(function (l) {\n      html += \"<div style='margin-top:8px;font-weight:bold\" + (l[0] === \"Overdue\" ? \";color:#B42318\" : \"\") + \"'>\" + l[0] + \"<\/div><ul style='margin:2px 0'>\" + l[1].map(function (t) { return \"<li>\" + esc(t) + \"<\/li>\"; }).join(\"\") + \"<\/ul>\";\n      text += \"\\n\" + l[0] + \":\\n\" + l[1].map(function (t) { return \"- \" + t; }).join(\"\\n\");\n    });\n  });\n  if (!html) return;\n  var st = (db.items._settings || {}).data || {};\n  MailApp.sendEmail(st.alertsTo || me(), \"Your deals today: \" + nToday + \" due, \" + nLate + \" overdue\", text.trim(), { htmlBody: \"<div style='font-family:Arial,sans-serif;font-size:14px;line-height:1.45'>\" + html + \"<p style='color:#777;font-size:12px'>As of the last time the app was open and saved.<\/p><\/div>\" });\n}\n";
     function hasBlanks(text) { return /\[(?:fill in|Add your)[^\]]*\]/i.test(text); }
 
     // ---- Email schedule and automatic sending ----
     // Everything that should go out for a file, with its time. to: "client" or "me".
+    const DEADLINE_NAMES = { s6: "Earnest money and option fee due", s2: "Seller's disclosure due", water: "Water disclosure due", leases: "Tenant leases due", s16: "Survey due", fin: "Loan approval deadline", s24: "Closing day" };
+    const longDay = iso => parseLocalDate(iso).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+    function isSample(d) { return /^deal-[123]$/.test(d.id); }
+    function cloudReady() { return autoReady() && (state.settings.autoV || 1) >= 3; }
     function emailPlan(d) {
       ensureDealSteps(d);
       const t = d.terms || {}, seller = isSellerSide(d), closed = d.stage.startsWith("Closed");
@@ -4883,6 +4952,13 @@
           if (!seller) add("option-day", "option", "Last day of your option period", at(iso, 10), { done: done("optmail") || done("s13"), stepId: "optmail" });
           add("option-3pm", "", "Alert to you: option period ends today at 5:00", at(iso, 15), { to: "me", done: done("s13") });
         }
+        // Every other contract deadline: 9 AM the day before and 9 AM that day
+        d.steps.filter(st => st.hard && st.due && st.id !== "s13").forEach(st => {
+          const name = DEADLINE_NAMES[st.id] || st.title.replace(/\?$/, "");
+          const o = { to: "me", deadline: name, due: st.due, done: st.status === "Done" || st.status === "N/A" };
+          add("dl-" + st.id + "-eve", "", name + " (day before)", at(toIso(addDays(st.due, -1)), 9), o);
+          add("dl-" + st.id + "-day", "", name + " (that day)", at(st.due, 9), Object.assign({}, o));
+        });
         if (!seller && !isCash(d)) add("appraisal", "appraisal", "Upcoming appraisal", null, { done: done("s14"), stepId: "s14", manual: "You send this one when you know the date" });
         if (d.closingDate) add("closing", "closing", `You're approaching closing (${closingLead()} days before)`, at(toIso(addDays(d.closingDate, -closingLead())), 10), { done: done("s23"), stepId: "s23" });
       }
@@ -4893,20 +4969,39 @@
         const n = f.id === "filter" ? 4 : 1;
         for (let i = 0; i < n; i++) {
           const due = i ? addMonths(f.due, 3 * i) : f.due;
-          add(f.id + (f.id === "filter" || f.id === "anniversary" ? "-" + due : ""), kind, f.title.replace(/^Every 3 months: /, ""), at(due, 10), { done: f.done, stepId: "follow:" + f.id });
+          add(f.id + (f.id === "filter" || f.id === "anniversary" ? "-" + due : ""), kind, f.title.replace(/^Every 3 months: /, ""), at(due, f.id === "review" ? 14 : 10), { done: f.done, stepId: "follow:" + f.id });
         }
       });
       list.forEach(x => {
-        x.sent = (d.mailSent || {})[x.id] && x.when && d.mailSent[x.id].when === x.when.getTime() ? d.mailSent[x.id].at : 0;
+        x.sentCheck = () => { x.sent = (d.mailSent || {})[x.id] && x.when && d.mailSent[x.id].when === x.when.getTime() ? d.mailSent[x.id].at : 0; };
         if (x.to === "client") {
           const m = messageFor(d, x.kind);
           Object.assign(x, { subject: m.subject, body: m.body, html: m.html || "", email: m.to });
           x.problem = !m.to ? "Add the client's email in Edit Details" : hasBlanks(m.body) ? "Needs: " + [...m.body.matchAll(/\[(?:fill in )?([^\]]+)\]/gi)].map(q => q[1]).join(", ") : "";
         } else {
-          x.subject = `${x.id === "option-3pm" ? "3:00 PM ALERT: option period ends TODAY at 5:00 PM" : "Option period ends TOMORROW at 5:00 PM"} - ${d.address.split(",")[0]}`;
-          x.body = `${d.address}\n${clientRole(d)}: ${d.clients}${d.phone ? ", " + d.phone : ""}\n\nThe option period ends ${optionEndText(d)}.\n\nCheck that any repair amendment is signed by everyone, or that the client is ready to move forward.`;
+          if (x.deadline) {
+            const tomorrow = x.id.endsWith("-eve");
+            x.subject = `${tomorrow ? "Deadline TOMORROW" : "Deadline TODAY"}: ${x.deadline} - ${d.address.split(",")[0]}`;
+            x.body = `${d.address}\n${clientRole(d)}: ${d.clients}${d.phone ? ", " + d.phone : ""}\n\n${x.deadline}\nDue ${longDay(x.due)}.\n\nMark this step done in the app if it's already handled.`;
+          } else x.subject = `${x.id === "option-3pm" ? "3:00 PM ALERT: option period ends TODAY at 5:00 PM" : "Option period ends TOMORROW at 5:00 PM"} - ${d.address.split(",")[0]}`;
+          if (!x.deadline) x.body = `${d.address}\n${clientRole(d)}: ${d.clients}${d.phone ? ", " + d.phone : ""}\n\nThe option period ends ${optionEndText(d)}.\n\nCheck that any repair amendment is signed by everyone, or that the client is ready to move forward.`;
           x.email = "me"; x.problem = "";
         }
+        if (x.id === "closing" && x.when && !x.done && d.autoSend && cloudReady()) {
+          // Its day passed before it could go (missing closing time, or a short contract): send the next morning instead
+          const due = x.when.getTime(), last = at(d.closingDate, 10).getTime();
+          if (x.problem || due > Date.now()) delete d.closeReady;
+          else if (d.closeReady || due < Date.now() - 3600000) {
+            d.closeReady = d.closeReady || Date.now();
+            const next = new Date(d.closeReady);
+            if (next.getHours() >= 10) next.setDate(next.getDate() + 1);
+            next.setHours(10, 0, 0, 0);
+            if (next.getTime() <= last) x.when = next;
+          }
+          x.once = true;
+        }
+        x.sentCheck();
+        delete x.sentCheck;
       });
       return list.sort((a, b) => (a.when ? a.when.getTime() : 9e15) - (b.when ? b.when.getTime() : 9e15));
     }
@@ -4921,11 +5016,12 @@
       return j;
     }
     function autoItems(d) {
-      if (!d.autoSend) return [];
-      const now = Date.now();
-      // Items stay listed for an hour past their time so a slow sender can finish them
-      return emailPlan(d).filter(x => x.when && !x.done && !x.sent && !x.problem && x.when.getTime() > now - 3600000)
-        .map(x => ({ id: x.id, when: x.when.getTime(), to: x.email, subject: x.subject, body: x.body, html: x.html || "", name: (state.settings.signature || "").split(",")[0].trim() }));
+      const now = Date.now(), st = state.settings, name = (st.signature || "").split(",")[0].trim();
+      // Your own alerts go out for every open deal. Client emails go out only where you turned them on.
+      // Items stay listed for an hour past their time so a slow sender can finish them.
+      return emailPlan(d).filter(x => (x.to === "me" || d.autoSend) && x.when && !x.done && !x.sent && !x.problem && x.when.getTime() > now - 3600000)
+        .map(x => x.to === "me" ? { id: x.id, when: x.when.getTime(), to: "me", alert: st.alertsTo || "", subject: x.subject, body: x.body }
+          : { id: x.id, when: x.when.getTime(), to: x.email, subject: x.subject, body: x.body, html: x.html || "", name, reply: st.replyTo || "", once: !!x.once });
     }
     function textHash(t) { let h = 5381; for (let i = 0; i < t.length; i++) h = (h * 33 ^ t.charCodeAt(i)) >>> 0; return h.toString(36); }
 
@@ -4942,38 +5038,182 @@
       _autoBusy = true;
       let changed = false;
       try {
-        const known = state.autoDeals = state.autoDeals || [];
-        for (const id of known.slice()) {
-          const d = state.deals.find(x => x.id === id);
-          if (d && d.autoSend) continue;
-          await autoCall({ action: "sync", deal: id, items: [] });
-          state.autoDeals = state.autoDeals.filter(x => x !== id);
-          changed = true;
-        }
-        for (const d of state.deals.filter(x => x.autoSend)) {
+        // Newest deals first, so an old copy on this device can't reschedule anything
+        if (cloudReady()) changed = await cloudSync();
+        state.autoDeals = state.autoDeals || [];
+        const v3 = cloudReady(), work = [];
+        state.autoDeals.filter(id => !state.deals.some(d => d.id === id)).forEach(id => work.push({ deal: id, items: [], gone: true }));
+        state.deals.filter(d => !isSample(d)).forEach(d => {
           const items = autoItems(d), hash = textHash(JSON.stringify(items));
-          if (!full && d.mailHash === hash) continue;
-          const r = await autoCall({ action: "sync", deal: d.id, items });
-          d.mailHash = hash;
+          if (!full && d.mailHash === hash) return;
+          if (!items.length && !state.autoDeals.includes(d.id) && !d.autoSend) return;
+          work.push({ deal: d.id, items, hash });
+        });
+        let answers = {};
+        if (work.length && v3) answers = (await autoCall({ action: "syncall", deals: work.map(w => ({ deal: w.deal, items: w.items })) })).deals;
+        else for (const w of work) answers[w.deal] = await autoCall({ action: "sync", deal: w.deal, items: w.items });
+        work.forEach(w => {
+          const r = answers[w.deal], d = state.deals.find(x => x.id === w.deal);
+          if (w.gone) { state.autoDeals = state.autoDeals.filter(x => x !== w.deal); changed = true; return; }
+          if (!r || !d) return;
+          const before = JSON.stringify([d.mailHash, d.mailMissed, d.mailSent]);
+          d.mailHash = w.hash;
           if (!state.autoDeals.includes(d.id)) state.autoDeals.push(d.id);
           d.mailMissed = r.missed || {};
           Object.keys(r.sent || {}).forEach(k => {
             const [id, when] = k.split("|");
             const was = (d.mailSent || {})[id];
-            if (was && was.when === Number(when)) return;
+            if (was && was.when >= Number(when)) return;
             d.mailSent = Object.assign({}, d.mailSent, { [id]: { when: Number(when), at: r.sent[k] } });
             markMailDone(d, id);
           });
-          changed = true;
-        }
+          if (JSON.stringify([d.mailHash, d.mailMissed, d.mailSent]) !== before) changed = true;
+        });
+        if (v3 && changed && await cloudSync()) changed = true;
         if (state.autoError) { state.autoError = ""; changed = true; }
       } catch (e) {
-        const msg = "Couldn't reach your email sender. Changes made since the last update aren't scheduled yet.";
+        const msg = "Couldn't reach Google. Changes since the last save are only on this device, and new emails aren't scheduled yet.";
         if (state.autoError !== msg) { state.autoError = msg; changed = true; }
       }
       _autoBusy = false;
-      if (changed) { saveState(true); if (!document.querySelector(".modal-backdrop.open") && !/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) renderAll(); }
+      if (changed) { saveState(true); renderWhenIdle(); }
+      updateBackupIndicator();
     }
+    let _idleTimer = null;
+    function renderWhenIdle() {
+      clearTimeout(_idleTimer);
+      if (document.querySelector(".modal-backdrop.open") || /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) { _idleTimer = setTimeout(renderWhenIdle, 2000); return; }
+      renderAll();
+    }
+
+    // ---- Same deals on every device, saved in your Google Drive ----
+    // Each device remembers the last version it shared (the "base"), so edits made on two devices can be combined.
+    const SYNC_KEY = "google_me_tc_sync_v1";
+    const DEVICE_ONLY = ["mailHash", "mailMissed", "activeSubTab", "activeDocTab", "timelineFilter", "collapsedSections", "lastAlertDay", "optAlertDay", "snoozeTs"];
+    const DEVICE_SETTINGS = ["autoUrl", "autoSecret", "autoV", "autoMe"];
+    function canon(v) { return Array.isArray(v) ? "[" + v.map(canon).join() + "]" : v && typeof v === "object" ? "{" + Object.keys(v).filter(k => v[k] !== undefined).sort().map(k => JSON.stringify(k) + ":" + canon(v[k])).join() + "}" : JSON.stringify(v === undefined ? null : v); }
+    function without(o, keys) { const c = JSON.parse(JSON.stringify(o)); keys.forEach(k => delete c[k]); return c; }
+    // Keeps both people's changes. If both changed the same thing, this device's change wins.
+    function merge3(base, mine, theirs) {
+      if (canon(mine) === canon(theirs)) return theirs;
+      const known = base !== undefined;
+      if (known && canon(mine) === canon(base)) return theirs;
+      if (known && canon(theirs) === canon(base)) return mine;
+      const plain = x => x && typeof x === "object" && !Array.isArray(x);
+      if (plain(mine) && plain(theirs)) {
+        const b = plain(base) ? base : {}, out = {};
+        new Set([...Object.keys(theirs), ...Object.keys(mine)]).forEach(k => {
+          const v = k in mine && k in theirs ? merge3(k in b ? b[k] : undefined, mine[k], theirs[k])
+            : k in mine ? (k in b && canon(mine[k]) === canon(b[k]) ? undefined : mine[k])
+            : (k in b && canon(theirs[k]) === canon(b[k]) ? undefined : theirs[k]);
+          if (v !== undefined) out[k] = v;
+        });
+        return out;
+      }
+      const ids = x => Array.isArray(x) && x.every(i => plain(i) && i.id !== undefined);
+      if (ids(mine) && ids(theirs)) {
+        const obj = l => Object.fromEntries(l.map(i => ["i" + i.id, i])), m = merge3(known && ids(base) ? obj(base) : undefined, obj(mine), obj(theirs));
+        return [...new Set([...theirs, ...mine].map(i => "i" + i.id))].filter(k => m[k]).map(k => m[k]);
+      }
+      return known ? mine : theirs;
+    }
+    function readSync() { try { return JSON.parse(localStorage.getItem(SYNC_KEY)) || null; } catch (e) { return null; } }
+    function writeSync(m) { try { localStorage.setItem(SYNC_KEY, JSON.stringify(m)); } catch (e) { localStorage.removeItem(SYNC_KEY); document.getElementById("save-error").classList.remove("hidden"); } }
+
+    async function cloudSync() {
+      let meta = readSync() || { gen: "", since: 0, items: {} }, changed = false;
+      const clean = x => normalizeState({ deals: [JSON.parse(JSON.stringify(x))], settings: { leadV: 1 } }).deals[0];
+      const mineOf = id => { if (id === "_settings") return without(state.settings, DEVICE_SETTINGS); const d = state.deals.find(x => x.id === id); return d ? without(d, DEVICE_ONLY) : null; };
+      for (let round = 0; round < 6; round++) {
+        const gone = state.deletedDeals = state.deletedDeals || [];
+        // Only the Delete button removes a deal. One that went missing any other way (reset, import) comes back.
+        Object.keys(meta.items).forEach(id => {
+          if (id !== "_settings" && meta.items[id].base && !gone.includes(id) && !state.deals.some(d => d.id === id)) { state.deals.push(clean(meta.items[id].base)); changed = true; }
+        });
+        const push = [];
+        ["_settings"].concat(state.deals.filter(d => !isSample(d)).map(d => d.id)).forEach(id => {
+          const m = meta.items[id], data = mineOf(id);
+          if (!m || canon(m.base) !== canon(data)) push.push({ id, base: m ? m.rev : 0, data });
+        });
+        gone.forEach(id => { const m = meta.items[id]; if (m && m.base && !state.deals.some(d => d.id === id)) push.push({ id, base: m.rev, data: null }); });
+        if (round && !push.length) break;
+        const r = await autoCall({ action: "data", gen: meta.gen, since: meta.since, push });
+        if (r.gen !== meta.gen) meta = { gen: r.gen, since: 0, items: {} };
+        push.forEach(p => { if (r.saved[p.id]) meta.items[p.id] = { rev: r.saved[p.id], base: p.data }; });
+        r.items.forEach(x => {
+          const m = meta.items[x.id], base = m ? m.base : undefined, mine = mineOf(x.id);
+          meta.items[x.id] = { rev: x.rev, base: x.data };
+          if (x.id === "_settings") {
+            const next = merge3(base || undefined, mine, x.data || {});
+            if (canon(next) !== canon(mine)) { const own = {}; DEVICE_SETTINGS.forEach(k => { if (k in state.settings) own[k] = state.settings[k]; }); state.settings = Object.assign({}, next, own); changed = true; }
+          } else if (!x.data) {
+            // Deleted on another device. Keep it if it was also changed here.
+            if (mine && base && canon(mine) === canon(base)) { state.deals = state.deals.filter(d => d.id !== x.id); changed = true; }
+          } else if (!mine) {
+            if (gone.includes(x.id) && (!base || canon(base) === canon(x.data))) return;
+            state.deletedDeals = state.deletedDeals.filter(i => i !== x.id);
+            state.deals.push(clean(x.data)); changed = true;
+          } else {
+            const next = clean(merge3(base || undefined, mine, x.data));
+            if (canon(next) !== canon(mine)) {
+              const d = state.deals.find(q => q.id === x.id), own = {};
+              DEVICE_ONLY.forEach(k => { if (k in d) own[k] = d[k]; });
+              Object.keys(d).forEach(k => delete d[k]);
+              Object.assign(d, next, own); changed = true;
+            }
+          }
+        });
+        meta.since = r.rev;
+        if (!state.deals.some(d => d.id === state.selectedDealId)) state.selectedDealId = state.deals[0]?.id || null;
+        if (changed) saveState(true);
+        writeSync(meta);
+      }
+      if (!_cloudAt && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+      _cloudAt = Date.now();
+      return changed;
+    }
+    let _cloudAt = 0;
+
+    function deviceLink() {
+      if (!cloudReady()) { showToast("Finish the setup and press Save & Test first."); return; }
+      copyTextSafe(location.href.split("#")[0] + "#connect=" + btoa(JSON.stringify({ u: state.settings.autoUrl, s: state.settings.autoSecret })));
+      showToast("Link copied. Open it on your other device.");
+    }
+    // Opening that link on another device connects it
+    async function connectFromLink(pasted) {
+      const m = (pasted || location.hash).match(/#connect=([\w+/=%-]+)\s*$/);
+      if (!m) return;
+      if (!pasted) history.replaceState(null, "", location.href.split("#")[0]);
+      let c;
+      try { c = JSON.parse(atob(decodeURIComponent(m[1]))); } catch (e) { showToast("That connection link is damaged. Copy a new one."); return; }
+      if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(c.u || "") || !/^[0-9a-f]{48}$/.test(c.s || "")) { showToast("That connection link isn't valid."); return; }
+      if (autoReady()) { showToast(state.settings.autoUrl === c.u ? "This device is already connected." : "This device is connected to a different sender. Turn that off first."); return; }
+      if (!confirm("Connect this device to your deals?\n\nOnly continue if you or your partner made this link. This device will be able to see and change every deal, and any deals already on it will be added.")) return;
+      Object.assign(state.settings, { autoUrl: c.u, autoSecret: c.s, autoV: 3 });
+      saveState(true);
+      showToast("Connecting...");
+      await autoSync(true);
+      showToast(state.autoError ? "Couldn't connect. Check your internet and open the link again." : "Connected. Your deals are here.");
+    }
+    // Another tab of the app saved something: use its copy instead of overwriting it
+    window.addEventListener("storage", e => { if (e.key === STORAGE_KEY && e.newValue) { state = loadState(); renderWhenIdle(); } });
+    document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - _cloudAt > 30000) queueAutoSync(300); });
+
+    // ---- Weekly client update ----
+    function weeklyDue(d) {
+      if (isSample(d) || d.stage.startsWith("Closed")) return false;
+      const last = Number((d.weekly || {}).at) || Number(d.createdAt) || Number(d.id.replace(/\D/g, "")) || 0;
+      return Date.now() - last >= 6.5 * 86400000;
+    }
+    function markWeekly(sent) {
+      const d = getActiveDeal();
+      if (!d) return;
+      d.weekly = { at: Date.now(), sent: !!sent };
+      saveState();
+      renderAll();
+      showToast(sent ? "Weekly update marked sent. The next one is in a week." : "Skipped. The next one is in a week.");
+    }
+
     // An email that went out finishes its step, so nobody sends it twice
     function markMailDone(d, id) {
       const step = { congrats: "s5", inspection: "s8", "option-day": "optmail", closing: "s23", post: "s27" }[id];
@@ -5003,11 +5243,12 @@
       const ready = autoReady(), plan = emailPlan(d);
       const fmt = w => w.toLocaleString("en-US", { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
       const pill = (c, x) => `<span class="pill ${c}">${escapeHtml(x)}</span>`;
+      const alerts = plan.filter(x => x.deadline), main = plan.filter(x => !x.deadline);
       const row = x => {
         const past = x.when && x.when.getTime() < Date.now() - 3600000;
         const st = x.sent ? pill("pill-green", "Sent " + fmt(new Date(x.sent))) : x.done ? pill("pill-green", "Done")
           : (d.mailMissed || {})[x.id] ? pill("pill-red", "Not sent: " + d.mailMissed[x.id]) : x.problem ? pill("pill-red", x.problem) : !x.when ? pill("pill-gray", x.manual || "Not scheduled")
-          : past ? pill("pill-gold", "Time has passed") : ready && d.autoSend ? pill("pill-blue", "Will send") : x.to === "me" ? pill("pill-gray", "Use your calendar") : pill("pill-gray", "You send it");
+          : past ? pill("pill-gold", "Time has passed") : ready && (d.autoSend || x.to === "me" && !isSample(d)) ? pill("pill-blue", "Will send") : x.to === "me" ? pill("pill-gray", "Use your calendar") : pill("pill-gray", "You send it");
         return `<div class="doc-row"><div style="font-size:12.5px;"><strong>${escapeHtml(x.title)}</strong><div class="muted" style="font-size:11.5px;">${x.when ? fmt(x.when) : ""}</div>${st}</div>${x.to === "client" ? `<button class="btn btn-sm" onclick="openComposer('${x.kind}', '${x.stepId}')">Preview</button>` : ""}</div>`;
       };
       return `
@@ -5018,11 +5259,13 @@
               <div class="muted" style="font-size:11.5px;">${isCash(d) ? "Cash" : "Financed"} ${isSellerSide(d) ? "seller" : "buyer"} emails, filled in from the contract</div>
             </div>
             ${ready ? `<label style="font-size:12.5px; font-weight:700;"><input type="checkbox" ${d.autoSend ? "checked" : ""} onchange="toggleAutoSend(this.checked)" /> Send automatically</label>`
-              : `<button class="btn btn-gold btn-sm" onclick="openAutoSetup()">⚡ Set Up Automatic Sending</button>`}
+              : `<button class="btn btn-gold btn-sm" onclick="openAutoSetup()">⚡ Connect Google</button>`}
           </div>
-          ${state.autoError && d.autoSend ? `<div class="clause-box danger" role="alert">${escapeHtml(state.autoError)} <button class="btn btn-sm" onclick="autoSync(true)">Try Again</button></div>` : ""}
-          ${ready && (state.settings.autoV || 1) < 2 ? `<div class="clause-box">Your sender in Google has the older code, so emails go out as plain text without the design. <button class="btn btn-sm" onclick="openAutoSetup()">Update It</button></div>` : ""}
-          ${plan.map(row).join("") || `<div class="muted">Nothing planned.</div>`}
+          ${state.autoError && ready ? `<div class="clause-box danger" role="alert">${escapeHtml(state.autoError)} <button class="btn btn-sm" onclick="autoSync(true)">Try Again</button></div>` : ""}
+          ${ready && !cloudReady() ? `<div class="clause-box">Your Google code is an older version. Update it to turn on automatic backup, your deals on every device, the morning email and the designed emails. <button class="btn btn-sm" onclick="openAutoSetup()">Update It</button></div>` : ""}
+          ${weeklyDue(d) ? `<div class="clause-box"><strong>📝 Weekly client update is ready</strong><div style="margin-top:6px; display:flex; gap:8px; flex-wrap:wrap;"><button class="btn btn-dark btn-sm" onclick="openComposer('update', 'weekly')">Review &amp; Send</button><button class="btn btn-sm" onclick="markWeekly(false)">Skip This Week</button></div></div>` : ""}
+          ${main.map(row).join("") || `<div class="muted">Nothing planned.</div>`}
+          ${alerts.length ? `<details style="margin-top:8px;"><summary style="cursor:pointer; font-size:12.5px; font-weight:700;">🔔 Deadline alerts to you (${alerts.filter(x => !x.done && !x.sent && x.when > new Date()).length} coming up)</summary>${alerts.map(row).join("")}</details>` : ""}
           ${ready ? `<div style="margin-top:8px;"><button class="btn btn-sm" onclick="openAutoSetup()">Sender settings</button></div>` : ""}
         </div>`;
     }
@@ -5033,20 +5276,34 @@
         state.settings.autoSecret = [...crypto.getRandomValues(new Uint8Array(24))].map(b => b.toString(16).padStart(2, "0")).join("");
         saveState();
       }
-      return AUTO_SCRIPT.replace("__SECRET__", state.settings.autoSecret);
+      return AUTO_SCRIPT.replace("__SECRET__", state.settings.autoSecret).replace("__TZ__", Intl.DateTimeFormat().resolvedOptions().timeZone || "America/Chicago");
     }
     function openAutoSetup() {
       document.getElementById("auto-url").value = state.settings.autoUrl || "";
       document.getElementById("auto-hours").value = numOr(state.settings.congratsHours, 2);
-      document.getElementById("auto-status").textContent = autoReady() ? "Connected." : "";
+      document.getElementById("auto-reply").value = state.settings.replyTo || "";
+      document.getElementById("auto-alerts").value = state.settings.alertsTo || "";
+      document.getElementById("auto-status").textContent = autoReady() ? "Connected." + (state.settings.autoMe ? " Emails come from " + state.settings.autoMe + "." : "") : "";
       openModal("modal-auto");
     }
     function copyAutoScript() { copyTextSafe(autoScriptText()); showToast("Code copied. Paste it into the Google page."); }
     async function saveAutoSetup() {
       const el = document.getElementById("auto-status");
+      const url = document.getElementById("auto-url").value.trim();
+      if (/#connect=/.test(url)) {
+        el.textContent = "Connecting...";
+        await connectFromLink(url);
+        openAutoSetup();
+        if (state.autoError || !autoReady()) el.textContent = "Couldn't connect with that link. Copy a new one from a device that's already connected.";
+        return;
+      }
       const hours = Number(document.getElementById("auto-hours").value);
       state.settings.congratsHours = hours >= 0 ? hours : 2;
-      const url = document.getElementById("auto-url").value.trim();
+      const mails = id => document.getElementById(id).value.split(/[,;]/).map(x => x.trim()).filter(Boolean);
+      const reply = mails("auto-reply"), alerts = mails("auto-alerts");
+      if (reply.length > 1 || reply.concat(alerts).some(x => !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x))) { el.textContent = "Check the reply and alert email addresses. Use one address for replies."; return; }
+      state.settings.replyTo = reply[0] || "";
+      state.settings.alertsTo = alerts.join(",");
       if (!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(url)) { el.textContent = "That isn't the Web app URL. It starts with https://script.google.com/macros/s/ and ends with /exec."; return; }
       if (!state.settings.autoSecret) { el.textContent = "Do step 1 first: copy the code and put it in Google."; return; }
       el.textContent = "Checking the connection...";
@@ -5054,23 +5311,30 @@
         const r = await autoCall({ action: "test" }, { autoUrl: url, autoSecret: state.settings.autoSecret });
         state.settings.autoUrl = url;
         state.settings.autoV = r.v || 1;
+        state.settings.autoMe = r.me || "";
         saveState();
-        el.textContent = r.running ? "Connected! A test email is on its way to " + r.me + "." : "Connected, but the timer isn't running. In Google, choose the setup function and press Run, then test again.";
+        autoSync(true);
+        el.textContent = r.running ? (r.v || 1) < 3 ? "Connected, but Google still has the older code. Follow the Already set up? steps." : "Connected! Client emails will come from " + r.me + ". A test email is on its way there." : "Connected, but the timer isn't running. In Google, choose the setup function and press Run, then test again.";
         renderAll();
       } catch (e) {
-        el.textContent = "Couldn't connect. Check that you deployed it with access set to Anyone, that you used the code from this device, and that you copied the Web app URL.";
+        el.textContent = "Couldn't connect. Check that you ran setup and allowed the permissions, that you deployed it with access set to Anyone, that you used the code from this device, and that you copied the Web app URL.";
       }
     }
-    function disconnectAuto() {
-      if (!confirm("Turn off automatic sending? Emails already scheduled will be cancelled.")) return;
+    async function disconnectAuto() {
+      if (!autoReady()) { closeModal("modal-auto"); return; }
+      if (!confirm("Turn off the Google connection on this device?\n\nScheduled client emails and alerts will be cancelled. Your deals stay on this device, and the saved copy stays in your Google Drive.")) return;
       const conn = { autoUrl: state.settings.autoUrl, autoSecret: state.settings.autoSecret };
-      if (autoReady()) autoCall({ action: "clear" }, conn).then(() => showToast("Automatic sending is off."), () => showToast("Couldn't reach Google to cancel. Delete the project at script.google.com to be sure."));
-      state.settings.autoUrl = "";
-      state.autoDeals = [];
       state.deals.forEach(d => { d.autoSend = false; d.mailHash = ""; });
+      let ok = true;
+      try { if (cloudReady()) await cloudSync(); await autoCall({ action: "clear" }, conn); } catch (e) { ok = false; }
+      DEVICE_SETTINGS.forEach(k => { state.settings[k] = ""; });
+      state.autoDeals = [];
+      state.autoError = "";
+      localStorage.removeItem(SYNC_KEY);
       saveState();
       closeModal("modal-auto");
       renderAll();
+      showToast(ok ? "The Google connection is off on this device." : "Couldn't reach Google to cancel. Delete the project at script.google.com to be sure.");
     }
 
     let _composeStep = null;
@@ -5092,7 +5356,7 @@
       document.getElementById("cmp-body").value = m.body;
       _composeHtml = m.html || "";
       const canSend = autoReady() && (state.settings.autoV || 1) >= 2;
-      document.getElementById("cmp-design").srcdoc = _composeHtml;
+      showDesign(_composeHtml);
       document.getElementById("cmp-design-wrap").classList.toggle("hidden", !_composeHtml);
       document.getElementById("cmp-copy-design").classList.toggle("hidden", !_composeHtml);
       document.getElementById("cmp-send").classList.toggle("hidden", !canSend);
@@ -5106,6 +5370,14 @@
       if (st && st.msg) openComposer(st.msg, stepId);
     }
     let _composeHtml = "";
+    // Drawn right in the page, walled off from the app's own styles. (A frame came up blank in some browsers.)
+    function showDesign(html) {
+      const box = document.getElementById("cmp-design");
+      const root = box.shadowRoot || box.attachShadow({ mode: "open" });
+      const body = html ? new DOMParser().parseFromString(html, "text/html").body : null;
+      root.innerHTML = body ? `<div style="color:#111;font-weight:400;letter-spacing:normal;text-transform:none;">${body.innerHTML}</div>` : "";
+      box.scrollTop = 0;
+    }
     async function copyDesign() {
       const text = document.getElementById("cmp-body").value;
       if (hasBlanks(text)) { showToast("Fill in the missing details on the deal first."); return; }
@@ -5121,7 +5393,7 @@
       if (!confirm(`Send this email to ${to} now, from your Gmail?`)) return;
       btn.disabled = true;
       try {
-        await autoCall({ action: "send", item: { to, subject: v("cmp-subject"), body: v("cmp-body"), html: _composeHtml, name: (state.settings.signature || "").split(",")[0].trim() } });
+        await autoCall({ action: "send", item: { to, subject: v("cmp-subject"), body: v("cmp-body"), html: _composeHtml, reply: state.settings.replyTo || "", name: (state.settings.signature || "").split(",")[0].trim() } });
         composeMarkDone();
         showToast("Email sent to " + to + ". You'll get a copy.");
       } catch (e) { showToast("Couldn't confirm it was sent. Check your Gmail Sent folder before trying again."); }
@@ -5129,6 +5401,7 @@
     }
     function composeMarkDone() {
       closeModal("modal-compose");
+      if (_composeStep === "weekly") { markWeekly(true); return; }
       if (_composeStep && _composeStep.startsWith("follow:")) { updateFollowUp(_composeStep.slice(7), "done", true); return; }
       if (_composeStep) updateStepField(_composeStep, "status", "Done");
       showToast("Step marked done.");
@@ -5198,7 +5471,7 @@
       state.lastBackupAt = new Date().toLocaleDateString("en-US", { month: "short", day: "numeric" });
       saveState();
       updateBackupIndicator();
-      const blob = new Blob([JSON.stringify(Object.assign({}, state, { autoDeals: [], settings: Object.assign({}, state.settings, { autoUrl: "", autoSecret: "" }) }), null, 2)], { type: "application/json" });
+      const blob = new Blob([JSON.stringify(Object.assign({}, state, { autoDeals: [], settings: Object.assign({}, state.settings, { autoUrl: "", autoSecret: "", autoMe: "" }) }), null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
@@ -5216,11 +5489,14 @@
         try {
           const parsed = JSON.parse(e.target.result);
           if (parsed && Array.isArray(parsed.deals)) {
-            if (!confirm(`Replace the ${state.deals.length} file(s) in this app with the ${parsed.deals.length} in this backup?`)) return;
+            if (!confirm(`Replace the ${state.deals.length} file(s) in this app with the ${parsed.deals.length} in this backup?${cloudReady() ? "\n\nThis also changes them on your other devices. Deals that aren't in the backup will stay." : ""}`)) return;
             const incoming = normalizeState(parsed);
             keepUndo("Import");
             // The email sender belongs to this device, not to the backup
-            Object.assign(incoming.settings, { autoUrl: state.settings.autoUrl || "", autoSecret: state.settings.autoSecret || "" });
+            // A setting the backup doesn't have keeps its current value
+            incoming.settings = Object.assign({}, state.settings, parsed.settings || {});
+            DEVICE_SETTINGS.forEach(k => { incoming.settings[k] = state.settings[k] || ""; });
+            incoming.deletedDeals = (state.deletedDeals || []).filter(id => !incoming.deals.some(d => d.id === id));
             incoming.autoDeals = [...new Set((state.autoDeals || []).concat(incoming.deals.filter(d => d.autoSend).map(d => d.id)))];
             incoming.deals.forEach(d => { d.mailHash = ""; });
             state = incoming;
@@ -5242,11 +5518,13 @@
 
     function resetDemoData() {
       const mine = state.deals.filter(d => !/^deal-[123]$/.test(d.id)).length;
-      if (!confirm(`Erase everything and restore the sample files?\n\nThis removes all ${state.deals.length} file(s)${mine ? `, including ${mine} of your own` : ""}. Export a JSON backup first if you may need them.`)) return;
+      if (!confirm(`Erase everything and restore the sample files?\n\nThis removes all ${state.deals.length} file(s)${mine ? `, including ${mine} of your own` : ""}. ${cloudReady() ? "Your own deals will come back from Google the next time it syncs. To remove one for good, use Delete." : "Export a JSON backup first if you may need them."}`)) return;
       keepUndo("Reset");
-      const conn = { autoUrl: state.settings.autoUrl || "", autoSecret: state.settings.autoSecret || "" }, had = state.autoDeals || [];
+      const conn = Object.fromEntries(DEVICE_SETTINGS.map(k => [k, state.settings[k] || ""])), had = state.autoDeals || [];
+      const keep = cloudReady() ? state.settings : {};
       state = defaultState();
-      Object.assign(state.settings, conn);
+      // Your settings are shared by every connected device, so resetting one doesn't erase them
+      Object.assign(state.settings, keep, conn);
       state.autoDeals = had;
       saveState();
       applyDarkMode();
@@ -5305,7 +5583,9 @@
       initPinLock();
       setTimeout(checkAlerts, 1500);
       setTimeout(prunePhotos, 4000);
-      setTimeout(() => autoSync(true), 3000);
+      if (/^#connect=/.test(location.hash)) setTimeout(() => connectFromLink(), 800);
+      else setTimeout(() => autoSync(true), 1500);
+      setInterval(() => { if (!document.hidden) autoSync(false); }, 60000 * 2);
       setInterval(() => autoSync(true), 15 * 60000);
       setInterval(checkAlerts, 60000);
     });
